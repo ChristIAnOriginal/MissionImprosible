@@ -8,6 +8,7 @@ on:
     branches: [master]
     paths:
       - 'missionimprosible/**'
+      - 'sitio-web/**'
       - '.github/workflows/mision-improsible-web.yml'
   workflow_dispatch:
 
@@ -44,6 +45,9 @@ jobs:
 
       - run: npm run build:web
 
+      # Página de ejemplo del sitio web de Falso Vacío, servida en /sitio-web/
+      - run: cp -r ../sitio-web dist-web/sitio-web
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: missionimprosible/dist-web
@@ -73,4 +77,5 @@ jobs:
           |-----------|--------|---------|
           | **Build** | ${{ needs.build.result == 'success' && '✅ Success' || '❌ Failed' }} | npm run build:web |
           | **Deploy** | ${{ needs.deploy.result == 'success' && '✅ Success' || '❌ Failed' }} | GitHub Pages |
+          | **Sitio web** | ${{ needs.deploy.result == 'success' && '✅ Success' || '❌ Failed' }} | /sitio-web/ |
           EOF

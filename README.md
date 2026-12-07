@@ -8,6 +8,7 @@ ScreenProjection/
 ├── missionimprosible/  Panel de control + proyección del show
 ├── dejavu/             Temporizador con rebobinado
 ├── habiaunavez/        Gestor de animaciones (cabina de nave, planetas, fondos)
+├── sitio-web/          Página web de ejemplo de Falso Vacío (estática, publicada en /sitio-web/)
 └── app4/               (cada app nueva es una carpeta hermana)
 ```
 

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Falso Vacío · Compañía de improvisación</title>
+  <meta name="description" content="Falso Vacío es una compañía de improvisación teatral. Cursos de impro para adultos, jóvenes y empresas, shows y novedades.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%23444'/%3E%3Ccircle cx='100' cy='100' r='76' fill='none' stroke='%23fff' stroke-width='10'/%3E%3Crect x='10' y='92' width='180' height='8' fill='%23fff'/%3E%3Cpath d='M30 110 H170 A70 70 0 0 1 30 110Z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,600;0,700;1,400&family=Teko:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Logo reutilizable (SVG). Color = currentColor; el "corte" usa --logo-bg -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="logo" viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="5"/>
+        <rect x="6" y="94" width="188" height="4.5" fill="currentColor"/>
+        <path d="M28.25 106 H171.75 A72 72 0 0 1 28.25 106 Z" fill="currentColor"/>
+        <text class="logo-falso" x="100" y="88" text-anchor="middle" textLength="126" lengthAdjust="spacingAndGlyphs">FALSO</text>
+        <text class="logo-vacio" x="100" y="150" text-anchor="middle" textLength="80" lengthAdjust="spacingAndGlyphs">VACÍO</text>
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="top">
+    <div class="header__inner">
+      <a href="#top" class="brand" aria-label="Falso Vacío, inicio">
+        <svg class="logo" style="--logo-bg: var(--c-black)"><use href="#logo"/></svg>
+        <span class="brand__name">Falso Vacío</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#novedades">Novedades</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#ruta">Ruta</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="#cursos" class="btn btn--orange header__cta">Inscríbete</a>
+      <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ SLIDER DE NOVEDADES ============ -->
+    <section class="hero" id="novedades" aria-roledescription="carrusel" aria-label="Novedades de Falso Vacío">
+      <div class="slides">
+
+        <article class="slide is-active" style="--accent: var(--c-green)" aria-roledescription="diapositiva" aria-label="1 de 5">
+          <div class="slide__media"><img src="assets/img/historias-verde.png" alt="Afiche de Historias Impro-Planetarias: actor con gabardina y micrófono"></div>
+          <div class="slide__body">
+            <span class="tag">Nuevo show</span>
+            <h2 class="slide__title">Historias<br><span class="outline">Impro-</span>planetarias</h2>
+            <p class="slide__text">Un viaje sin guion por galaxias que todavía no existen. Ustedes eligen el planeta, nosotros lo habitamos.</p>
+            <p class="slide__meta">Viernes y sábados · 8:00 p.m.</p>
+            <a href="#contacto" class="btn btn--light">Reservar entradas</a>
+          </div>
+        </article>
+
+        <article class="slide" style="--accent: var(--c-orange)" aria-roledescription="diapositiva" aria-label="2 de 5" aria-hidden="true">
+          <div class="slide__media"><img src="assets/img/elenco-naranja.png" alt="El elenco de Falso Vacío en escena sobre fondo naranja" loading="lazy"></div>
+          <div class="slide__body">
+            <span class="tag">Inscripciones abiertas</span>
+            <h2 class="slide__title">Nivel 1<br><span class="outline">empieza</span> en enero</h2>
+            <p class="slide__text">Tu primer curso de improvisación. No necesitas experiencia, solo ganas de lanzarte al vacío.</p>
+            <p class="slide__meta">Inicio 13 de enero · Cupos limitados</p>
+            <a href="#cursos" class="btn btn--dark" data-enroll="Nivel 1 · Fundamentos">Quiero inscribirme</a>
+          </div>
+        </article>
+
+        <article class="slide" style="--accent: var(--c-ochre)" aria-roledescription="diapositiva" aria-label="3 de 5" aria-hidden="true">
+          <div class="slide__media"><img src="assets/img/valentina.png" alt="Retrato de Valentina Villalobos dividido entre ocre y negro" loading="lazy"></div>
+          <div class="slide__body">
+            <span class="tag">Elenco</span>
+            <h2 class="slide__title">Valentina<br><span class="outline">Villalobos</span></h2>
+            <p class="slide__text">Se suma a la compañía y estará a cargo del nuevo taller de impro para jóvenes.</p>
+            <p class="slide__meta">Conócela en escena este mes</p>
+            <a href="#cursos" class="btn btn--dark">Ver su taller</a>
+          </div>
+        </article>
+
+        <article class="slide slide--mono" style="--accent: var(--c-black)" aria-roledescription="diapositiva" aria-label="4 de 5" aria-hidden="true">
+          <div class="slide__media"><img src="assets/img/agentes-bn.png" alt="Dos actores en blanco y negro con gafas oscuras y pistolas de juguete" loading="lazy"></div>
+          <div class="slide__body">
+            <span class="tag">Taller intensivo</span>
+            <h2 class="slide__title">Impro<br><span class="outline">Noir</span></h2>
+            <p class="slide__text">Tres fines de semana de suspenso, sombras y detectives. Improvisación de género para quienes ya tienen base.</p>
+            <p class="slide__meta">Febrero · 3 sábados</p>
+            <a href="#cursos" class="btn btn--light" data-enroll="Taller intensivo · Impro Noir">Apartar cupo</a>
+          </div>
+        </article>
+
+        <article class="slide" style="--accent: var(--c-teal)" aria-roledescription="diapositiva" aria-label="5 de 5" aria-hidden="true">
+          <div class="slide__media"><img src="assets/img/turquesa-pixel.png" alt="Actor con gorro y micrófono, interrumpido por bloques turquesa" loading="lazy"></div>
+          <div class="slide__body">
+            <span class="tag">Empresas</span>
+            <h2 class="slide__title">Impro<br><span class="outline">para</span> equipos</h2>
+            <p class="slide__text">Talleres a la medida para que tu equipo escuche mejor, se adapte rápido y construya en conjunto.</p>
+            <p class="slide__meta">Presencial o en tu oficina</p>
+            <a href="#contacto" class="btn btn--dark">Cotizar taller</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="hero__controls">
+        <button class="arrow arrow--prev" aria-label="Novedad anterior">&#8592;</button>
+        <div class="dots" role="tablist" aria-label="Elegir novedad"></div>
+        <button class="arrow arrow--next" aria-label="Novedad siguiente">&#8594;</button>
+        <button class="pause" aria-label="Pausar carrusel" aria-pressed="false"><span></span></button>
+      </div>
+      <div class="hero__progress"><span></span></div>
+      <span class="hero__label" aria-hidden="true">Novedades</span>
+    </section>
+
+    <!-- ============ CINTA ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Escuchar</span><i></i><span>Aceptar</span><i></i><span>Construir</span><i></i><span>Arriesgar</span><i></i><span>Jugar</span><i></i>
+        <span>Escuchar</span><i></i><span>Aceptar</span><i></i><span>Construir</span><i></i><span>Arriesgar</span><i></i><span>Jugar</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ NOSOTROS / IDENTIDAD ============ -->
+    <section class="about" id="nosotros">
+      <div class="container about__grid">
+        <div class="about__intro">
+          <p class="eyebrow">Quiénes somos</p>
+          <h2 class="h-xl">El vacío<br>nunca está<br><span class="outline">vacío</span></h2>
+        </div>
+        <div class="about__text">
+          <p class="lead">Falso Vacío es una compañía de improvisación teatral. Subimos al escenario sin guion, sin escenografía y sin red: solo con lo que el público nos da y lo que el grupo construye en el momento.</p>
+          <p>Creemos que un escenario vacío es una invitación. Que cada silencio está lleno de posibilidades. Por eso hacemos shows, formamos improvisadores y llevamos la impro a equipos de trabajo: para enseñar a escuchar, aceptar y crear juntos.</p>
+          <div class="stats">
+            <div><strong data-count="8">0</strong><span>años en escena</span></div>
+            <div><strong data-count="1200">0</strong><span>estudiantes formados</span></div>
+            <div><strong data-count="300">0</strong><span>funciones</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container pillars">
+        <article class="pillar" style="--accent: var(--c-orange)">
+          <div class="half"><span></span><span></span></div>
+          <h3>Dualidad</h3>
+          <p>Lo serio y lo absurdo, lo que planeamos y lo que pasa. En impro conviven los opuestos.</p>
+        </article>
+        <article class="pillar" style="--accent: var(--c-teal)">
+          <div class="half"><span></span><span></span></div>
+          <h3>Complementariedad</h3>
+          <p>Nadie improvisa solo. Cada idea completa la de otra persona, como dos mitades de un círculo.</p>
+        </article>
+        <article class="pillar" style="--accent: var(--c-green)">
+          <div class="half"><span></span><span></span></div>
+          <h3>Vacíos que se llenan</h3>
+          <p>Partimos de nada. Lo que aparece en escena lo ponen el grupo y el público.</p>
+        </article>
+        <article class="pillar" style="--accent: var(--c-ochre)">
+          <div class="half"><span></span><span></span></div>
+          <h3>Minimalismo</h3>
+          <p>Un cuerpo, una voz, una sugerencia. No hace falta más para contar una historia.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CURSOS ============ -->
+    <section class="courses" id="cursos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Escuela Falso Vacío</p>
+            <h2 class="h-xl">Cursos</h2>
+          </div>
+          <p class="section-head__text">Aprende a improvisar con la compañía. Grupos pequeños, mucho juego y una muestra final frente a público real.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrar cursos">
+          <button class="chip is-active" data-filter="todos">Todos</button>
+          <button class="chip" data-filter="adultos">Adultos</button>
+          <button class="chip" data-filter="jovenes">Jóvenes</button>
+          <button class="chip" data-filter="intensivos">Intensivos</button>
+          <button class="chip" data-filter="empresas">Empresas</button>
+        </div>
+
+        <div class="course-grid">
+
+          <article class="course" data-cat="adultos" style="--accent: var(--c-orange)">
+            <header class="course__top">
+              <span class="course__level">Nivel 1</span>
+              <h3>Fundamentos</h3>
+              <span class="badge">Más vendido</span>
+            </header>
+            <div class="course__body">
+              <p>Escucha, aceptación y confianza. El punto de partida para quien nunca ha improvisado.</p>
+              <ul class="course__facts">
+                <li><b>Duración</b> 10 semanas</li>
+                <li><b>Horario</b> Martes 7:00 – 9:30 p.m.</li>
+                <li><b>Inicio</b> 13 de enero</li>
+              </ul>
+              <div class="seats"><span style="--fill: 70%"></span><small>Quedan 5 cupos de 16</small></div>
+              <div class="course__foot">
+                <p class="price">$480.000 <small>COP</small></p>
+                <button class="btn btn--dark" data-enroll="Nivel 1 · Fundamentos">Inscribirme</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course" data-cat="adultos" style="--accent: var(--c-teal)">
+            <header class="course__top">
+              <span class="course__level">Nivel 2</span>
+              <h3>Escena y personaje</h3>
+            </header>
+            <div class="course__body">
+              <p>Construye personajes con cuerpo y voz, relaciones claras y escenas que avanzan.</p>
+              <ul class="course__facts">
+                <li><b>Duración</b> 10 semanas</li>
+                <li><b>Horario</b> Jueves 7:00 – 9:30 p.m.</li>
+                <li><b>Requisito</b> Nivel 1</li>
+              </ul>
+              <div class="seats"><span style="--fill: 45%"></span><small>Quedan 9 cupos de 16</small></div>
+              <div class="course__foot">
+                <p class="price">$520.000 <small>COP</small></p>
+                <button class="btn btn--dark" data-enroll="Nivel 2 · Escena y personaje">Inscribirme</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course" data-cat="adultos" style="--accent: var(--c-green)">
+            <header class="course__top">
+              <span class="course__level">Nivel 3</span>
+              <h3>Narrativa larga</h3>
+            </header>
+            <div class="course__body">
+              <p>Formatos de largo aliento: historias de 45 minutos creadas en vivo, de principio a fin.</p>
+              <ul class="course__facts">
+                <li><b>Duración</b> 12 semanas</li>
+                <li><b>Horario</b> Sábados 10:00 a.m. – 1:00 p.m.</li>
+                <li><b>Requisito</b> Nivel 2</li>
+              </ul>
+              <div class="seats"><span style="--fill: 85%"></span><small>Quedan 2 cupos de 12</small></div>
+              <div class="course__foot">
+                <p class="price">$560.000 <small>COP</small></p>
+                <button class="btn btn--dark" data-enroll="Nivel 3 · Narrativa larga">Inscribirme</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course" data-cat="jovenes" style="--accent: var(--c-ochre)">
+            <header class="course__top">
+              <span class="course__level">14 a 17 años</span>
+              <h3>Impro joven</h3>
+              <span class="badge">Nuevo</span>
+            </header>
+            <div class="course__body">
+              <p>Un espacio para perder el miedo a equivocarse, ganar seguridad y hacer amigos jugando. Con Valentina Villalobos.</p>
+              <ul class="course__facts">
+                <li><b>Duración</b> 8 semanas</li>
+                <li><b>Horario</b> Sábados 2:00 – 4:30 p.m.</li>
+                <li><b>Inicio</b> 17 de enero</li>
+              </ul>
+              <div class="seats"><span style="--fill: 30%"></span><small>Quedan 10 cupos de 14</small></div>
+              <div class="course__foot">
+                <p class="price">$390.000 <small>COP</small></p>
+                <button class="btn btn--dark" data-enroll="Impro joven (14 a 17 años)">Inscribirme</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course course--mono" data-cat="intensivos" style="--accent: var(--c-black)">
+            <header class="course__top">
+              <span class="course__level">Intensivo</span>
+              <h3>Impro Noir</h3>
+            </header>
+            <div class="course__body">
+              <p>Suspenso, misterio y detectives. Tres sábados para dominar la impro de género policial.</p>
+              <ul class="course__facts">
+                <li><b>Duración</b> 3 sábados (12 horas)</li>
+                <li><b>Horario</b> 9:00 a.m. – 1:00 p.m.</li>
+                <li><b>Requisito</b> Nivel 1</li>
+              </ul>
+              <div class="seats"><span style="--fill: 55%"></span><small>Quedan 6 cupos de 14</small></div>
+              <div class="course__foot">
+                <p class="price">$260.000 <small>COP</small></p>
+                <button class="btn btn--light" data-enroll="Taller intensivo · Impro Noir">Inscribirme</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course course--outline" data-cat="empresas" style="--accent: var(--c-gray)">
+            <header class="course__top">
+              <span class="course__level">Empresas</span>
+              <h3>Impro para equipos</h3>
+            </header>
+            <div class="course__body">
+              <p>Talleres de 2 a 8 horas sobre escucha activa, adaptación al cambio, creatividad y comunicación.</p>
+              <ul class="course__facts">
+                <li><b>Formato</b> Presencial o virtual</li>
+                <li><b>Grupos</b> De 8 a 40 personas</li>
+                <li><b>Lugar</b> Nuestra sala o tu oficina</li>
+              </ul>
+              <div class="course__foot">
+                <p class="price price--quote">A la medida</p>
+                <a href="#contacto" class="btn btn--dark">Cotizar</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RUTA DE APRENDIZAJE ============ -->
+    <section class="route" id="ruta">
+      <div class="container">
+        <p class="eyebrow">Tu ruta</p>
+        <h2 class="h-xl">Del primer juego<br>al <span class="outline">escenario</span></h2>
+        <ol class="route__line">
+          <li style="--accent: var(--c-orange)"><span class="dot"></span><b>Nivel 1</b><p>Fundamentos: escucha, aceptación, confianza.</p></li>
+          <li style="--accent: var(--c-teal)"><span class="dot"></span><b>Nivel 2</b><p>Personajes, relaciones y escenas sólidas.</p></li>
+          <li style="--accent: var(--c-green)"><span class="dot"></span><b>Nivel 3</b><p>Narrativa larga y formatos de show.</p></li>
+          <li style="--accent: var(--c-ochre)"><span class="dot"></span><b>Grupo de práctica</b><p>Funciones abiertas con la compañía.</p></li>
+          <li style="--accent: var(--c-white)"><span class="dot"></span><b>Elenco</b><p>Audiciones para formar parte de Falso Vacío.</p></li>
+        </ol>
+
+        <div class="includes">
+          <div class="includes__item"><b>Muestra final</b><span>Cada nivel termina con una función frente a público real.</span></div>
+          <div class="includes__item"><b>Grupos pequeños</b><span>Máximo 16 personas para que todos jueguen.</span></div>
+          <div class="includes__item"><b>Shows gratis</b><span>Entrada libre a nuestras funciones mientras cursas.</span></div>
+          <div class="includes__item"><b>Pago en cuotas</b><span>Divide el valor del curso en dos pagos.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIOS ============ -->
+    <section class="quotes">
+      <div class="container quotes__grid">
+        <figure class="quote" style="--accent: var(--c-orange)">
+          <blockquote>“Entré para perder el miedo a hablar en público y salí con un grupo de amigos y ganas de seguir al Nivel 2.”</blockquote>
+          <figcaption>Laura M. · Nivel 1</figcaption>
+        </figure>
+        <figure class="quote" style="--accent: var(--c-teal)">
+          <blockquote>“Aprendí que equivocarse en escena es un regalo. Eso me cambió también la forma de trabajar.”</blockquote>
+          <figcaption>Andrés R. · Nivel 3</figcaption>
+        </figure>
+        <figure class="quote" style="--accent: var(--c-green)">
+          <blockquote>“El taller para nuestro equipo fue lo mejor del año. Nos escuchamos de verdad por primera vez.”</blockquote>
+          <figcaption>Equipo de producto · Taller empresas</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="preguntas">
+      <div class="container faq__grid">
+        <div>
+          <p class="eyebrow">Antes de inscribirte</p>
+          <h2 class="h-xl">Preguntas<br><span class="outline">frecuentes</span></h2>
+        </div>
+        <div class="faq__list">
+          <details>
+            <summary>¿Necesito experiencia en teatro?</summary>
+            <p>No. El Nivel 1 está pensado para personas que nunca han pisado un escenario. Solo necesitas ropa cómoda y ganas de jugar.</p>
+          </details>
+          <details>
+            <summary>¿Qué pasa si falto a una clase?</summary>
+            <p>Puedes reponerla asistiendo a la misma sesión en otro grupo del mismo nivel, según disponibilidad.</p>
+          </details>
+          <details>
+            <summary>¿Cómo se paga el curso?</summary>
+            <p>Por transferencia o tarjeta. Puedes pagar el total o dividirlo en dos cuotas: la primera reserva tu cupo.</p>
+          </details>
+          <details>
+            <summary>¿Me sirve si soy muy tímido o tímida?</summary>
+            <p>Sí, y mucho. Buena parte de quienes llegan lo hacen para ganar confianza. Avanzamos paso a paso y nadie está obligado a nada.</p>
+          </details>
+          <details>
+            <summary>¿Puedo ir a ver una clase antes?</summary>
+            <p>Hacemos una clase abierta gratuita antes de cada inicio de nivel. Escríbenos y te reservamos un lugar.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="contact" id="contacto">
+      <div class="contact__split">
+        <div class="contact__side">
+          <svg class="logo logo--big" style="--logo-bg: var(--c-orange)"><use href="#logo"/></svg>
+          <h2 class="h-xl">Lánzate<br>al vacío</h2>
+          <p>Escríbenos para inscripciones, reservas de shows o talleres para tu empresa. Respondemos en menos de 24 horas.</p>
+          <ul class="contact__list">
+            <li><b>Correo</b> <a href="mailto:hola@falsovacio.com">hola@falsovacio.com</a></li>
+            <li><b>WhatsApp</b> <a href="https://wa.me/570000000000" target="_blank" rel="noopener">+57 000 000 0000</a></li>
+            <li><b>Instagram</b> <a href="#" rel="noopener">@falsovacio</a></li>
+          </ul>
+        </div>
+        <form class="form" id="contact-form" novalidate>
+          <h3>Escríbenos</h3>
+          <label>Nombre<input name="nombre" required autocomplete="name"></label>
+          <label>Correo<input name="correo" type="email" required autocomplete="email"></label>
+          <label>Me interesa
+            <select name="interes">
+              <option>Un curso</option>
+              <option>Un show</option>
+              <option>Taller para empresas</option>
+              <option>Otra cosa</option>
+            </select>
+          </label>
+          <label>Mensaje<textarea name="mensaje" rows="4"></textarea></label>
+          <button class="btn btn--dark" type="submit">Enviar mensaje</button>
+          <p class="form__ok" role="status" hidden>¡Gracias! Te escribiremos muy pronto.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="brand" aria-label="Volver arriba">
+        <svg class="logo" style="--logo-bg: var(--c-black)"><use href="#logo"/></svg>
+      </a>
+      <p>Falso Vacío · Compañía de improvisación</p>
+      <p class="footer__small">© <span id="year"></span> Falso Vacío. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL DE INSCRIPCIÓN ============ -->
+  <dialog class="modal" id="enroll-modal" aria-labelledby="enroll-title">
+    <form method="dialog" class="modal__close-form"><button class="modal__close" aria-label="Cerrar">&times;</button></form>
+    <div class="modal__head">
+      <p class="eyebrow">Inscripción</p>
+      <h3 id="enroll-title">Reserva tu cupo</h3>
+    </div>
+    <form class="form form--modal" id="enroll-form" novalidate>
+      <label>Curso
+        <select name="curso" id="enroll-course">
+          <option>Nivel 1 · Fundamentos</option>
+          <option>Nivel 2 · Escena y personaje</option>
+          <option>Nivel 3 · Narrativa larga</option>
+          <option>Impro joven (14 a 17 años)</option>
+          <option>Taller intensivo · Impro Noir</option>
+        </select>
+      </label>
+      <label>Nombre completo<input name="nombre" required autocomplete="name"></label>
+      <div class="form__row">
+        <label>Correo<input name="correo" type="email" required autocomplete="email"></label>
+        <label>Teléfono<input name="telefono" type="tel" required autocomplete="tel"></label>
+      </div>
+      <fieldset class="pay">
+        <legend>Forma de pago</legend>
+        <label class="radio"><input type="radio" name="pago" value="total" checked> Pago total</label>
+        <label class="radio"><input type="radio" name="pago" value="cuotas"> Dos cuotas</label>
+      </fieldset>
+      <button class="btn btn--orange btn--block" type="submit">Reservar cupo</button>
+      <p class="form__note">Te enviaremos los datos de pago por correo. Tu cupo queda reservado por 48 horas.</p>
+      <p class="form__ok" role="status" hidden>¡Listo! Revisa tu correo para completar la inscripción.</p>
+    </form>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
