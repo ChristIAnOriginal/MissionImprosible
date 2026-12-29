@@ -36,98 +36,79 @@
         <span class="brand__name">Falso Vacío</span>
       </a>
       <nav class="nav" id="nav" aria-label="Principal">
-        <a href="#novedades">Novedades</a>
         <a href="#nosotros">Nosotros</a>
-        <a href="#cursos">Cursos</a>
-        <a href="#ruta">Ruta</a>
+        <a href="#galaxia">Galaxia</a>
+        <a href="#cursos">Formación</a>
         <a href="#preguntas">Preguntas</a>
         <a href="#contacto">Contacto</a>
       </nav>
-      <a href="#cursos" class="btn btn--orange header__cta">Inscríbete</a>
+      <a href="https://forms.cloud.microsoft/r/wg10R7sGhw" target="_blank" rel="noopener" class="btn btn--jump btn--orange header__cta"><small>Inscríbete</small><span>Saltar al vacío</span></a>
       <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
     </div>
   </header>
 
   <main id="main">
 
-    <!-- ============ SLIDER DE NOVEDADES ============ -->
-    <section class="hero" id="novedades" aria-roledescription="carrusel" aria-label="Novedades de Falso Vacío">
-      <div class="slides">
-
-        <article class="slide is-active" style="--accent: var(--c-green)" aria-roledescription="diapositiva" aria-label="1 de 5">
-          <div class="slide__media"><img src="assets/img/historias-verde.png" alt="Afiche de Historias Impro-Planetarias: actor con gabardina y micrófono"></div>
-          <div class="slide__body">
-            <span class="tag">Nuevo show</span>
-            <h2 class="slide__title">Historias<br><span class="outline">Impro-</span>planetarias</h2>
-            <p class="slide__text">Un viaje sin guion por galaxias que todavía no existen. Ustedes eligen el planeta, nosotros lo habitamos.</p>
-            <p class="slide__meta">Viernes y sábados · 8:00 p.m.</p>
-            <a href="#contacto" class="btn btn--light">Reservar entradas</a>
+    <!-- ============ BANNER DE INICIO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__texture" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Compañía de improvisación</p>
+          <h1 class="hero__title" id="hero-title">Sí,<br><span class="outline">y además…</span></h1>
+          <p class="hero__lead">La primera regla de la impro: aceptar lo que llega y construir encima. Sin guion, sin red y siempre en grupo.</p>
+          <div class="hero__ctas">
+            <a href="#galaxia" class="btn btn--orange">Ver la galaxia de cursos</a>
+            <a href="#contacto" class="btn btn--ghost">Contáctanos</a>
           </div>
-        </article>
-
-        <article class="slide" style="--accent: var(--c-orange)" aria-roledescription="diapositiva" aria-label="2 de 5" aria-hidden="true">
-          <div class="slide__media"><img src="assets/img/elenco-naranja.png" alt="El elenco de Falso Vacío en escena sobre fondo naranja" loading="lazy"></div>
-          <div class="slide__body">
-            <span class="tag">Inscripciones abiertas</span>
-            <h2 class="slide__title">Nivel 1<br><span class="outline">empieza</span> en enero</h2>
-            <p class="slide__text">Tu primer curso de improvisación. No necesitas experiencia, solo ganas de lanzarte al vacío.</p>
-            <p class="slide__meta">Inicio 13 de enero · Cupos limitados</p>
-            <a href="#cursos" class="btn btn--dark" data-enroll="Nivel 1 · Fundamentos">Quiero inscribirme</a>
-          </div>
-        </article>
-
-        <article class="slide" style="--accent: var(--c-ochre)" aria-roledescription="diapositiva" aria-label="3 de 5" aria-hidden="true">
-          <div class="slide__media"><img src="assets/img/valentina.png" alt="Retrato de Valentina Villalobos dividido entre ocre y negro" loading="lazy"></div>
-          <div class="slide__body">
-            <span class="tag">Elenco</span>
-            <h2 class="slide__title">Valentina<br><span class="outline">Villalobos</span></h2>
-            <p class="slide__text">Se suma a la compañía y estará a cargo del nuevo taller de impro para jóvenes.</p>
-            <p class="slide__meta">Conócela en escena este mes</p>
-            <a href="#cursos" class="btn btn--dark">Ver su taller</a>
-          </div>
-        </article>
-
-        <article class="slide slide--mono" style="--accent: var(--c-black)" aria-roledescription="diapositiva" aria-label="4 de 5" aria-hidden="true">
-          <div class="slide__media"><img src="assets/img/agentes-bn.png" alt="Dos actores en blanco y negro con gafas oscuras y pistolas de juguete" loading="lazy"></div>
-          <div class="slide__body">
-            <span class="tag">Taller intensivo</span>
-            <h2 class="slide__title">Impro<br><span class="outline">Noir</span></h2>
-            <p class="slide__text">Tres fines de semana de suspenso, sombras y detectives. Improvisación de género para quienes ya tienen base.</p>
-            <p class="slide__meta">Febrero · 3 sábados</p>
-            <a href="#cursos" class="btn btn--light" data-enroll="Taller intensivo · Impro Noir">Apartar cupo</a>
-          </div>
-        </article>
-
-        <article class="slide" style="--accent: var(--c-teal)" aria-roledescription="diapositiva" aria-label="5 de 5" aria-hidden="true">
-          <div class="slide__media"><img src="assets/img/turquesa-pixel.png" alt="Actor con gorro y micrófono, interrumpido por bloques turquesa" loading="lazy"></div>
-          <div class="slide__body">
-            <span class="tag">Empresas</span>
-            <h2 class="slide__title">Impro<br><span class="outline">para</span> equipos</h2>
-            <p class="slide__text">Talleres a la medida para que tu equipo escuche mejor, se adapte rápido y construya en conjunto.</p>
-            <p class="slide__meta">Presencial o en tu oficina</p>
-            <a href="#contacto" class="btn btn--dark">Cotizar taller</a>
-          </div>
-        </article>
-
+        </div>
+        <!-- Elenco: cada persona es una capa (assets/img/elenco/*.png). Al pasar el cursor
+             se levanta y aparece un contorno blanco detrás. -->
+        <div class="hero__media">
+          <span class="hero__sun" aria-hidden="true"></span>
+          <svg class="elenco" viewBox="0 0 675 303" role="img" aria-label="El elenco de Falso Vacío: Santi, Jorge, Sofi, Jupa, Tini, Frank">
+            <defs>
+              <filter id="el-halo" x="-10%" y="-10%" width="120%" height="120%">
+                <feMorphology in="SourceAlpha" operator="dilate" radius="3.2" result="grueso"/>
+                <feFlood flood-color="#fff"/>
+                <feComposite in2="grueso" operator="in"/>
+              </filter>
+              <clipPath id="el-base"><rect x="-20" y="-20" width="715" height="323"/></clipPath>
+              <clipPath id="el-clip-frank"><rect x="446.41" y="20.59" width="227.48" height="290.34"/></clipPath>
+              <g id="el-src-frank" clip-path="url(#el-clip-frank)"><image id="el-frank" href="assets/img/elenco/frank.png" x="446.41" y="8.78" width="227.48" height="303.81"/></g>
+              <g id="el-src-santi"><image id="el-santi" href="assets/img/elenco/santi.png" x="0.77" y="8.89" width="232.72" height="310.54"/></g>
+              <clipPath id="el-clip-jorge"><rect x="80.00" y="21.45" width="231.88" height="294.83"/></clipPath>
+              <g id="el-src-jorge" clip-path="url(#el-clip-jorge)"><image id="el-jorge" href="assets/img/elenco/jorge.png" x="79.91" y="21.45" width="286.60" height="382.38"/></g>
+              <clipPath id="el-clip-tini"><rect x="362.00" y="21.00" width="221.75" height="295.91"/></clipPath>
+              <g id="el-src-tini" clip-path="url(#el-clip-tini)"><image id="el-tini" href="assets/img/elenco/tini.png" x="361.51" y="20.59" width="222.24" height="296.33"/></g>
+              <clipPath id="el-clip-sofi"><rect x="171.12" y="0.00" width="245.88" height="328.50"/></clipPath>
+              <g id="el-src-sofi" clip-path="url(#el-clip-sofi)"><image id="el-sofi" href="assets/img/elenco/sofi.png" x="171.12" y="0.00" width="246.19" height="328.50"/></g>
+              <clipPath id="el-clip-jupa"><rect x="290.20" y="58.32" width="206.53" height="258.16"/></clipPath>
+              <g id="el-src-jupa" clip-path="url(#el-clip-jupa)"><image id="el-jupa" href="assets/img/elenco/jupa.png" x="265.13" y="21.45" width="231.97" height="309.05"/></g>
+            </defs>
+            <g class="elenco__gente" clip-path="url(#el-base)">
+              <g class="persona" data-i="0"><use class="persona__halo" href="#el-src-frank" filter="url(#el-halo)"/><use href="#el-src-frank"/></g>
+              <g class="persona" data-i="1"><use class="persona__halo" href="#el-src-santi" filter="url(#el-halo)"/><use href="#el-src-santi"/></g>
+              <g class="persona" data-i="2"><use class="persona__halo" href="#el-src-jorge" filter="url(#el-halo)"/><use href="#el-src-jorge"/></g>
+              <g class="persona" data-i="3"><use class="persona__halo" href="#el-src-tini" filter="url(#el-halo)"/><use href="#el-src-tini"/></g>
+              <g class="persona" data-i="4"><use class="persona__halo" href="#el-src-sofi" filter="url(#el-halo)"/><use href="#el-src-sofi"/></g>
+              <g class="persona" data-i="5"><use class="persona__halo" href="#el-src-jupa" filter="url(#el-halo)"/><use href="#el-src-jupa"/></g>
+            </g>
+            <g class="elenco__hits">
+              <polygon class="elenco__hit" data-i="0" data-name="Frank" points="533.6,46.2 528.4,50.8 524.3,55.5 521.2,60.2 520.1,64.9 519.1,69.5 519.1,74.2 519.1,78.9 520.1,83.5 520.1,88.2 520.1,92.9 521.2,97.6 522.2,102.2 524.3,106.9 525.3,111.6 528.4,116.3 531.6,120.9 531.6,125.6 522.2,130.3 509.8,134.9 498.3,139.6 492.1,144.3 489.0,149.0 486.9,153.6 483.8,158.3 481.7,163.0 478.6,167.7 476.5,172.3 474.4,177.0 472.4,181.7 470.3,186.4 467.2,191.0 466.1,195.7 471.3,200.4 476.5,205.0 477.6,209.7 477.6,214.4 476.5,219.1 475.5,223.7 473.4,228.4 472.4,233.1 471.3,237.8 471.3,242.4 470.3,247.1 470.3,251.8 469.3,256.4 469.3,261.1 469.3,265.8 469.3,270.5 469.3,275.1 469.3,279.8 469.3,284.5 470.3,289.2 470.3,293.8 470.3,298.5 469.3,303.2 640.6,303.2 640.6,298.5 641.6,293.8 641.6,289.2 642.7,284.5 642.7,279.8 643.7,275.1 643.7,270.5 643.7,265.8 644.8,261.1 644.8,256.4 644.8,251.8 644.8,247.1 644.8,242.4 643.7,237.8 642.7,233.1 641.6,228.4 640.6,223.7 639.6,219.1 638.5,214.4 637.5,209.7 637.5,205.0 644.8,200.4 646.8,195.7 645.8,191.0 643.7,186.4 641.6,181.7 638.5,177.0 636.4,172.3 634.4,167.7 632.3,163.0 630.2,158.3 628.1,153.6 626.1,149.0 622.9,144.3 618.8,139.6 614.6,134.9 603.2,130.3 587.6,125.6 577.3,120.9 570.0,116.3 572.1,111.6 573.1,106.9 574.1,102.2 574.1,97.6 576.2,92.9 575.2,88.2 575.2,83.5 573.1,78.9 573.1,74.2 572.1,69.5 570.0,64.9 567.9,60.2 564.8,55.5 559.6,50.8 556.5,46.2"/>
+              <polygon class="elenco__hit" data-i="1" data-name="Santi" points="104.6,50.9 102.5,55.6 98.4,60.3 95.3,65.0 94.2,69.6 93.2,74.3 92.2,79.0 92.2,83.7 92.2,88.3 92.2,93.0 90.1,97.7 91.1,102.4 92.2,107.0 94.2,111.7 98.4,116.4 102.5,121.0 103.6,125.7 103.6,130.4 97.3,135.1 88.0,139.7 67.2,144.4 65.2,149.1 62.0,153.8 60.0,158.4 57.9,163.1 56.8,167.8 55.8,172.4 52.7,177.1 48.5,181.8 45.4,186.5 43.3,191.1 40.2,195.8 37.1,200.5 36.1,205.2 35.0,209.8 34.0,214.5 31.9,219.2 30.9,223.9 29.8,228.5 29.8,233.2 30.9,237.9 31.9,242.5 66.2,247.2 66.2,251.9 66.2,256.6 65.2,261.2 64.1,265.9 63.1,270.6 62.0,275.3 60.0,279.9 57.9,284.6 56.8,289.3 54.8,293.9 53.7,298.6 52.7,303.3 171.1,303.3 169.0,298.6 169.0,293.9 170.0,289.3 170.0,284.6 170.0,279.9 170.0,275.3 169.0,270.6 170.0,265.9 173.2,261.2 174.2,256.6 176.3,251.9 178.3,247.2 180.4,242.5 182.5,237.9 184.6,233.2 185.6,228.5 186.7,223.9 193.9,219.2 197.0,214.5 197.0,209.8 196.0,205.2 196.0,200.5 196.0,195.8 196.0,191.1 196.0,186.5 196.0,181.8 196.0,177.1 195.0,172.4 195.0,167.8 193.9,163.1 192.9,158.4 190.8,153.8 189.8,149.1 183.5,144.4 171.1,139.7 160.7,135.1 151.3,130.4 142.0,125.7 139.9,121.0 139.9,116.4 139.9,111.7 146.2,107.0 148.2,102.4 149.3,97.7 149.3,93.0 145.1,88.3 146.2,83.7 146.2,79.0 145.1,74.3 144.1,69.6 141.0,65.0 137.8,60.3 131.6,55.6 126.4,50.9"/>
+              <polygon class="elenco__hit" data-i="2" data-name="Jorge" points="190.0,65.1 182.7,71.3 178.6,77.5 176.5,83.8 176.5,90.0 176.5,96.2 173.4,102.5 173.4,108.7 176.5,114.9 181.7,121.1 184.8,127.4 187.9,133.6 177.5,139.8 164.0,146.1 149.5,152.3 140.1,158.5 137.0,164.8 133.9,171.0 131.8,177.2 130.8,183.5 129.8,189.7 128.7,195.9 127.7,202.1 126.6,208.4 126.6,214.6 124.6,220.8 125.6,227.1 129.8,233.3 131.8,239.5 131.8,245.8 132.9,252.0 133.9,258.2 134.9,264.5 138.1,270.7 143.3,276.9 149.5,283.1 154.7,289.4 158.8,295.6 158.8,301.8 278.3,301.8 276.2,295.6 280.3,289.4 285.5,283.1 289.7,276.9 293.8,270.7 299.0,264.5 303.2,258.2 305.3,252.0 304.2,245.8 305.3,239.5 304.2,233.3 304.2,227.1 303.2,220.8 305.3,214.6 307.3,208.4 302.1,202.1 299.0,195.9 296.9,189.7 294.9,183.5 292.8,177.2 290.7,171.0 288.6,164.8 285.5,158.5 281.4,152.3 267.9,146.1 249.2,139.8 232.6,133.6 230.5,127.4 233.6,121.1 235.7,114.9 237.8,108.7 239.8,102.5 239.8,96.2 234.6,90.0 233.6,83.8 231.5,77.5 227.4,71.3 219.1,65.1"/>
+              <polygon class="elenco__hit" data-i="3" data-name="Tini" points="467.4,76.7 456.0,81.3 450.8,86.0 449.8,90.7 446.7,95.4 443.5,100.0 441.5,104.7 440.4,109.4 438.4,114.1 437.3,118.7 437.3,123.4 436.3,128.1 433.2,132.7 432.1,137.4 431.1,142.1 429.0,146.8 428.0,151.4 428.0,156.1 429.0,160.8 431.1,165.5 421.7,170.1 412.4,174.8 408.2,179.5 405.1,184.1 403.0,188.8 399.9,193.5 397.9,198.2 395.8,202.8 393.7,207.5 391.6,212.2 390.6,216.9 387.5,221.5 385.4,226.2 385.4,230.9 388.5,235.6 387.5,240.2 387.5,244.9 386.4,249.6 386.4,254.2 386.4,258.9 386.4,263.6 387.5,268.3 387.5,272.9 388.5,277.6 392.7,282.3 404.1,287.0 404.1,291.6 403.0,296.3 399.9,301.0 531.8,301.0 531.8,296.3 532.9,291.6 550.5,287.0 555.7,282.3 556.7,277.6 557.8,272.9 558.8,268.3 559.9,263.6 560.9,258.9 560.9,254.2 561.9,249.6 563.0,244.9 561.9,240.2 560.9,235.6 559.9,230.9 558.8,226.2 557.8,221.5 555.7,216.9 554.7,212.2 553.6,207.5 552.6,202.8 550.5,198.2 548.4,193.5 545.3,188.8 541.2,184.1 537.0,179.5 523.5,174.8 516.2,170.1 511.0,165.5 510.0,160.8 506.9,156.1 506.9,151.4 507.9,146.8 507.9,142.1 507.9,137.4 509.0,132.7 507.9,128.1 506.9,123.4 506.9,118.7 503.8,114.1 501.7,109.4 500.7,104.7 498.6,100.0 497.5,95.4 494.4,90.7 490.3,86.0 485.1,81.3 474.7,76.7"/>
+              <polygon class="elenco__hit" data-i="4" data-name="Sofi" points="266.7,67.5 258.4,72.7 253.2,77.9 250.0,83.1 250.0,88.3 248.0,93.5 248.0,98.7 248.0,103.8 246.9,109.0 248.0,114.2 248.0,119.4 250.0,124.6 248.0,129.8 246.9,135.0 245.9,140.2 241.7,145.4 239.7,150.6 235.5,155.8 242.8,161.0 237.6,166.2 232.4,171.3 226.2,176.5 222.0,181.7 221.0,186.9 221.0,192.1 219.9,197.3 219.9,202.5 218.9,207.7 217.9,212.9 216.8,218.1 214.7,223.3 214.7,228.5 219.9,233.7 228.2,238.8 229.3,244.0 231.4,249.2 233.4,254.4 235.5,259.6 237.6,264.8 239.7,270.0 239.7,275.2 239.7,280.4 238.6,285.6 237.6,290.8 237.6,296.0 238.6,301.2 333.1,301.2 334.2,296.0 333.1,290.8 334.2,285.6 337.3,280.4 343.5,275.2 353.9,270.0 363.2,264.8 366.4,259.6 366.4,254.4 365.3,249.2 363.2,244.0 361.2,238.8 358.0,233.7 356.0,228.5 352.9,223.3 350.8,218.1 348.7,212.9 345.6,207.7 343.5,202.5 342.5,197.3 340.4,192.1 337.3,186.9 334.2,181.7 332.1,176.5 327.9,171.3 322.7,166.2 309.2,161.0 290.5,155.8 290.5,150.6 290.5,145.4 294.7,140.2 298.9,135.0 302.0,129.8 304.0,124.6 305.1,119.4 305.1,114.2 305.1,109.0 305.1,103.8 307.2,98.7 307.2,93.5 306.1,88.3 304.0,83.1 300.9,77.9 297.8,72.7 290.5,67.5"/>
+              <polygon class="elenco__hit" data-i="5" data-name="Jupa" points="369.0,63.5 361.7,68.2 358.6,72.9 355.5,77.5 353.4,82.2 352.4,86.9 351.3,91.6 351.3,96.2 351.3,100.9 352.4,105.6 354.4,110.2 351.3,114.9 353.4,119.6 355.5,124.3 356.5,128.9 359.6,133.6 361.7,138.3 361.7,143.0 360.7,147.6 356.5,152.3 348.2,157.0 339.9,161.6 331.6,166.3 323.3,171.0 315.0,175.7 309.8,180.3 307.7,185.0 305.6,189.7 304.6,194.4 302.5,199.0 301.5,203.7 299.4,208.4 298.4,213.1 297.3,217.7 296.3,222.4 295.2,227.1 294.2,231.7 294.2,236.4 292.1,241.1 290.2,245.8 296.3,250.4 301.5,255.1 301.5,259.8 300.4,264.5 300.4,269.1 299.4,273.8 298.4,278.5 296.3,283.1 295.2,287.8 294.2,292.5 293.2,297.2 292.1,301.8 464.5,301.8 464.5,297.2 464.5,292.5 463.5,287.8 463.5,283.1 462.4,278.5 461.4,273.8 460.4,269.1 460.4,264.5 460.4,259.8 461.4,255.1 468.7,250.4 474.9,245.8 473.9,241.1 472.8,236.4 471.8,231.7 470.7,227.1 469.7,222.4 467.6,217.7 466.6,213.1 465.6,208.4 463.5,203.7 461.4,199.0 459.3,194.4 458.3,189.7 457.2,185.0 455.2,180.3 452.1,175.7 446.9,171.0 438.6,166.3 430.2,161.6 419.9,157.0 412.6,152.3 403.2,147.6 402.2,143.0 401.2,138.3 404.3,133.6 406.4,128.9 407.4,124.3 409.5,119.6 411.6,114.9 410.5,110.2 410.5,105.6 410.5,100.9 411.6,96.2 410.5,91.6 410.5,86.9 409.5,82.2 407.4,77.5 405.3,72.9 403.2,68.2 392.9,63.5"/>
+            </g>
+          </svg>
+          <span class="hero__tear" aria-hidden="true">Nada está escrito</span>
+          <span class="elenco__name" aria-hidden="true"></span>
+        </div>
       </div>
-
-      <div class="hero__controls">
-        <button class="arrow arrow--prev" aria-label="Novedad anterior">&#8592;</button>
-        <div class="dots" role="tablist" aria-label="Elegir novedad"></div>
-        <button class="arrow arrow--next" aria-label="Novedad siguiente">&#8594;</button>
-        <button class="pause" aria-label="Pausar carrusel" aria-pressed="false"><span></span></button>
-      </div>
-      <div class="hero__progress"><span></span></div>
-      <span class="hero__label" aria-hidden="true">Novedades</span>
+      <div class="torn-edge" aria-hidden="true"></div>
     </section>
-
-    <!-- ============ CINTA ============ -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker__track">
-        <span>Escuchar</span><i></i><span>Aceptar</span><i></i><span>Construir</span><i></i><span>Arriesgar</span><i></i><span>Jugar</span><i></i>
-        <span>Escuchar</span><i></i><span>Aceptar</span><i></i><span>Construir</span><i></i><span>Arriesgar</span><i></i><span>Jugar</span><i></i>
-      </div>
-    </div>
 
     <!-- ============ NOSOTROS / IDENTIDAD ============ -->
     <section class="about" id="nosotros">
@@ -171,6 +152,63 @@
       </div>
     </section>
 
+    <!-- ============ GALAXIA DE CURSOS ============ -->
+    <section class="galaxy" id="galaxia" aria-labelledby="galaxy-title">
+      <canvas class="galaxy__sky" aria-hidden="true"></canvas>
+      <div class="galaxy__texture" aria-hidden="true"></div>
+
+      <div class="galaxy__intro">
+        <p class="eyebrow">Escuela Falso Vacío</p>
+        <h2 class="galaxy__title" id="galaxy-title">Recorre<br>la <span class="outline">galaxia</span></h2>
+        <p class="galaxy__lead">Cada estrella con anillo es un curso: pasa el cursor sobre ella para ver la información, o haz clic para dejarla fija. El viaje empieza a la izquierda y termina fuera de la galaxia, en el vacío.</p>
+      </div>
+
+      <div class="galaxy__stage">
+        <svg class="galaxy__route" aria-hidden="true">
+          <path class="route-main" />
+          <path class="route-main route-main--flow" />
+          <path class="route-jump" data-from="n2" />
+          <path class="route-jump" data-from="n3" />
+        </svg>
+
+        <span class="galaxy__jump-label" aria-hidden="true">Salto al vacío</span>
+
+        <button class="star" data-course="n1" style="--x: 19%; --y: 65%; --accent: var(--c-green)" aria-expanded="false" aria-controls="star-card">
+          <span class="star__ring" aria-hidden="true"></span>
+          <span class="star__core" aria-hidden="true"></span>
+          <span class="star__label"><small>Nivel 1</small><b>Fundamentos</b></span>
+        </button>
+
+        <button class="star" data-course="n2" style="--x: 38%; --y: 59%; --accent: var(--c-teal)" aria-expanded="false" aria-controls="star-card">
+          <span class="star__ring" aria-hidden="true"></span>
+          <span class="star__core" aria-hidden="true"></span>
+          <span class="star__label"><small>Nivel 2</small><b>Escena y personaje</b></span>
+        </button>
+
+        <button class="star" data-course="n3" style="--x: 58%; --y: 49%; --accent: var(--c-purple)" aria-expanded="false" aria-controls="star-card">
+          <span class="star__ring" aria-hidden="true"></span>
+          <span class="star__core" aria-hidden="true"></span>
+          <span class="star__label"><small>Continuo jugando</small><b>Narrativa larga</b></span>
+        </button>
+
+        <button class="star star--void" data-course="av" style="--x: 70%; --y: 15%; --accent: var(--c-orange)" aria-expanded="false" aria-controls="star-card">
+          <span class="star__ring" aria-hidden="true"></span>
+          <span class="star__core" aria-hidden="true"></span>
+          <span class="star__label star__label--orange"><small>Nivel avanzado</small><b>Explorando el vacío</b></span>
+        </button>
+      </div>
+
+      <div class="star-card" id="star-card" role="region" aria-live="polite" hidden></div>
+
+      <ul class="galaxy__legend" aria-label="Leyenda">
+        <li><span class="legend-course" aria-hidden="true"></span>Curso: pasa el cursor</li>
+        <li><span class="legend-deco" aria-hidden="true"></span>Estrella decorativa</li>
+        <li><span class="legend-route" aria-hidden="true"></span>Tu ruta</li>
+      </ul>
+
+      <div class="torn-edge torn-edge--light" aria-hidden="true"></div>
+    </section>
+
     <!-- ============ CURSOS ============ -->
     <section class="courses" id="cursos">
       <div class="container">
@@ -182,17 +220,9 @@
           <p class="section-head__text">Aprende a improvisar con la compañía. Grupos pequeños, mucho juego y una muestra final frente a público real.</p>
         </div>
 
-        <div class="filters" role="group" aria-label="Filtrar cursos">
-          <button class="chip is-active" data-filter="todos">Todos</button>
-          <button class="chip" data-filter="adultos">Adultos</button>
-          <button class="chip" data-filter="jovenes">Jóvenes</button>
-          <button class="chip" data-filter="intensivos">Intensivos</button>
-          <button class="chip" data-filter="empresas">Empresas</button>
-        </div>
-
         <div class="course-grid">
 
-          <article class="course" data-cat="adultos" style="--accent: var(--c-orange)">
+          <article class="course" id="curso-n1" style="--accent: var(--c-green)">
             <header class="course__top">
               <span class="course__level">Nivel 1</span>
               <h3>Fundamentos</h3>
@@ -208,12 +238,15 @@
               <div class="seats"><span style="--fill: 70%"></span><small>Quedan 5 cupos de 16</small></div>
               <div class="course__foot">
                 <p class="price">$480.000 <small>COP</small></p>
-                <button class="btn btn--dark" data-enroll="Nivel 1 · Fundamentos">Inscribirme</button>
+                <div class="course__actions">
+                  <a class="btn btn--outline" href="cursos/nivel-1.html" aria-label="Ver más sobre Nivel 1">Ver más</a>
+                  <a class="btn btn--jump btn--dark" href="https://forms.cloud.microsoft/r/wg10R7sGhw" target="_blank" rel="noopener"><small>Inscríbete</small><span>Saltar al vacío</span></a>
+                </div>
               </div>
             </div>
           </article>
 
-          <article class="course" data-cat="adultos" style="--accent: var(--c-teal)">
+          <article class="course" id="curso-n2" style="--accent: var(--c-teal)">
             <header class="course__top">
               <span class="course__level">Nivel 2</span>
               <h3>Escena y personaje</h3>
@@ -228,14 +261,17 @@
               <div class="seats"><span style="--fill: 45%"></span><small>Quedan 9 cupos de 16</small></div>
               <div class="course__foot">
                 <p class="price">$520.000 <small>COP</small></p>
-                <button class="btn btn--dark" data-enroll="Nivel 2 · Escena y personaje">Inscribirme</button>
+                <div class="course__actions">
+                  <a class="btn btn--outline" href="cursos/nivel-2.html" aria-label="Ver más sobre Nivel 2">Ver más</a>
+                  <a class="btn btn--jump btn--dark" href="https://forms.cloud.microsoft/r/wg10R7sGhw" target="_blank" rel="noopener"><small>Inscríbete</small><span>Saltar al vacío</span></a>
+                </div>
               </div>
             </div>
           </article>
 
-          <article class="course" data-cat="adultos" style="--accent: var(--c-green)">
+          <article class="course" id="curso-n3" style="--accent: var(--c-purple)">
             <header class="course__top">
-              <span class="course__level">Nivel 3</span>
+              <span class="course__level">Continuo jugando</span>
               <h3>Narrativa larga</h3>
             </header>
             <div class="course__body">
@@ -248,112 +284,38 @@
               <div class="seats"><span style="--fill: 85%"></span><small>Quedan 2 cupos de 12</small></div>
               <div class="course__foot">
                 <p class="price">$560.000 <small>COP</small></p>
-                <button class="btn btn--dark" data-enroll="Nivel 3 · Narrativa larga">Inscribirme</button>
+                <div class="course__actions">
+                  <a class="btn btn--outline" href="cursos/nivel-3.html" aria-label="Ver más sobre Continuo jugando">Ver más</a>
+                  <a class="btn btn--jump btn--dark" href="https://forms.cloud.microsoft/r/wg10R7sGhw" target="_blank" rel="noopener"><small>Inscríbete</small><span>Saltar al vacío</span></a>
+                </div>
               </div>
             </div>
           </article>
 
-          <article class="course" data-cat="jovenes" style="--accent: var(--c-ochre)">
+          <article class="course" id="curso-av" style="--accent: var(--c-orange)">
             <header class="course__top">
-              <span class="course__level">14 a 17 años</span>
-              <h3>Impro joven</h3>
-              <span class="badge">Nuevo</span>
+              <span class="course__level">Nivel avanzado</span>
+              <h3>Explorando el vacío</h3>
             </header>
             <div class="course__body">
-              <p>Un espacio para perder el miedo a equivocarse, ganar seguridad y hacer amigos jugando. Con Valentina Villalobos.</p>
+              <p>El laboratorio de la compañía: formatos experimentales y un show propio frente a público.</p>
               <ul class="course__facts">
-                <li><b>Duración</b> 8 semanas</li>
-                <li><b>Horario</b> Sábados 2:00 – 4:30 p.m.</li>
-                <li><b>Inicio</b> 17 de enero</li>
+                <li><b>Duración</b> 12 semanas</li>
+                <li><b>Horario</b> Miércoles 7:00 – 10:00 p.m.</li>
+                <li><b>Requisito</b> Continuo jugando o audición</li>
               </ul>
-              <div class="seats"><span style="--fill: 30%"></span><small>Quedan 10 cupos de 14</small></div>
+              <div class="seats"><span style="--fill: 60%"></span><small>Quedan 4 cupos de 10</small></div>
               <div class="course__foot">
-                <p class="price">$390.000 <small>COP</small></p>
-                <button class="btn btn--dark" data-enroll="Impro joven (14 a 17 años)">Inscribirme</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="course course--mono" data-cat="intensivos" style="--accent: var(--c-black)">
-            <header class="course__top">
-              <span class="course__level">Intensivo</span>
-              <h3>Impro Noir</h3>
-            </header>
-            <div class="course__body">
-              <p>Suspenso, misterio y detectives. Tres sábados para dominar la impro de género policial.</p>
-              <ul class="course__facts">
-                <li><b>Duración</b> 3 sábados (12 horas)</li>
-                <li><b>Horario</b> 9:00 a.m. – 1:00 p.m.</li>
-                <li><b>Requisito</b> Nivel 1</li>
-              </ul>
-              <div class="seats"><span style="--fill: 55%"></span><small>Quedan 6 cupos de 14</small></div>
-              <div class="course__foot">
-                <p class="price">$260.000 <small>COP</small></p>
-                <button class="btn btn--light" data-enroll="Taller intensivo · Impro Noir">Inscribirme</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="course course--outline" data-cat="empresas" style="--accent: var(--c-gray)">
-            <header class="course__top">
-              <span class="course__level">Empresas</span>
-              <h3>Impro para equipos</h3>
-            </header>
-            <div class="course__body">
-              <p>Talleres de 2 a 8 horas sobre escucha activa, adaptación al cambio, creatividad y comunicación.</p>
-              <ul class="course__facts">
-                <li><b>Formato</b> Presencial o virtual</li>
-                <li><b>Grupos</b> De 8 a 40 personas</li>
-                <li><b>Lugar</b> Nuestra sala o tu oficina</li>
-              </ul>
-              <div class="course__foot">
-                <p class="price price--quote">A la medida</p>
-                <a href="#contacto" class="btn btn--dark">Cotizar</a>
+                <p class="price">$620.000 <small>COP</small></p>
+                <div class="course__actions">
+                  <a class="btn btn--outline" href="cursos/explorando-el-vacio.html" aria-label="Ver más sobre Explorando el vacío">Ver más</a>
+                  <a class="btn btn--jump btn--dark" href="https://forms.cloud.microsoft/r/wg10R7sGhw" target="_blank" rel="noopener"><small>Inscríbete</small><span>Saltar al vacío</span></a>
+                </div>
               </div>
             </div>
           </article>
 
         </div>
-      </div>
-    </section>
-
-    <!-- ============ RUTA DE APRENDIZAJE ============ -->
-    <section class="route" id="ruta">
-      <div class="container">
-        <p class="eyebrow">Tu ruta</p>
-        <h2 class="h-xl">Del primer juego<br>al <span class="outline">escenario</span></h2>
-        <ol class="route__line">
-          <li style="--accent: var(--c-orange)"><span class="dot"></span><b>Nivel 1</b><p>Fundamentos: escucha, aceptación, confianza.</p></li>
-          <li style="--accent: var(--c-teal)"><span class="dot"></span><b>Nivel 2</b><p>Personajes, relaciones y escenas sólidas.</p></li>
-          <li style="--accent: var(--c-green)"><span class="dot"></span><b>Nivel 3</b><p>Narrativa larga y formatos de show.</p></li>
-          <li style="--accent: var(--c-ochre)"><span class="dot"></span><b>Grupo de práctica</b><p>Funciones abiertas con la compañía.</p></li>
-          <li style="--accent: var(--c-white)"><span class="dot"></span><b>Elenco</b><p>Audiciones para formar parte de Falso Vacío.</p></li>
-        </ol>
-
-        <div class="includes">
-          <div class="includes__item"><b>Muestra final</b><span>Cada nivel termina con una función frente a público real.</span></div>
-          <div class="includes__item"><b>Grupos pequeños</b><span>Máximo 16 personas para que todos jueguen.</span></div>
-          <div class="includes__item"><b>Shows gratis</b><span>Entrada libre a nuestras funciones mientras cursas.</span></div>
-          <div class="includes__item"><b>Pago en cuotas</b><span>Divide el valor del curso en dos pagos.</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ TESTIMONIOS ============ -->
-    <section class="quotes">
-      <div class="container quotes__grid">
-        <figure class="quote" style="--accent: var(--c-orange)">
-          <blockquote>“Entré para perder el miedo a hablar en público y salí con un grupo de amigos y ganas de seguir al Nivel 2.”</blockquote>
-          <figcaption>Laura M. · Nivel 1</figcaption>
-        </figure>
-        <figure class="quote" style="--accent: var(--c-teal)">
-          <blockquote>“Aprendí que equivocarse en escena es un regalo. Eso me cambió también la forma de trabajar.”</blockquote>
-          <figcaption>Andrés R. · Nivel 3</figcaption>
-        </figure>
-        <figure class="quote" style="--accent: var(--c-green)">
-          <blockquote>“El taller para nuestro equipo fue lo mejor del año. Nos escuchamos de verdad por primera vez.”</blockquote>
-          <figcaption>Equipo de producto · Taller empresas</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -434,6 +396,9 @@
     </div>
   </footer>
 
+  <!-- ============ BOTÓN FLOTANTE ============ -->
+  <a href="https://forms.cloud.microsoft/r/wg10R7sGhw" target="_blank" rel="noopener" class="fab" tabindex="-1" aria-label="Saltar al vacío: abre el formulario de inscripción"><span class="fab__tip" aria-hidden="true">¡Inscríbete aquí!</span><span class="fab__icon" aria-hidden="true"></span><span class="fab__text"><small>Inscríbete</small><b>Saltar al vacío</b></span></a>
+
   <!-- ============ MODAL DE INSCRIPCIÓN ============ -->
   <dialog class="modal" id="enroll-modal" aria-labelledby="enroll-title">
     <form method="dialog" class="modal__close-form"><button class="modal__close" aria-label="Cerrar">&times;</button></form>
@@ -446,9 +411,8 @@
         <select name="curso" id="enroll-course">
           <option>Nivel 1 · Fundamentos</option>
           <option>Nivel 2 · Escena y personaje</option>
-          <option>Nivel 3 · Narrativa larga</option>
-          <option>Impro joven (14 a 17 años)</option>
-          <option>Taller intensivo · Impro Noir</option>
+          <option>Continuo jugando · Narrativa larga</option>
+          <option>Nivel avanzado · Explorando el vacío</option>
         </select>
       </label>
       <label>Nombre completo<input name="nombre" required autocomplete="name"></label>
