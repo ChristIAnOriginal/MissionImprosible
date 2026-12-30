@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backoffice · Falso Vacío</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%23000'/%3E%3Ccircle cx='100' cy='100' r='76' fill='none' stroke='%23fff' stroke-width='10'/%3E%3Crect x='10' y='92' width='180' height='8' fill='%23fff'/%3E%3Cpath d='M30 110 H170 A70 70 0 0 1 30 110Z' fill='%23ff751f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;600;700&family=Teko:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="logo" viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="5"/>
+        <rect x="6" y="94" width="188" height="4.5" fill="currentColor"/>
+        <path d="M28.25 106 H171.75 A72 72 0 0 1 28.25 106 Z" fill="currentColor"/>
+        <text class="logo-falso" x="100" y="88" text-anchor="middle" textLength="126" lengthAdjust="spacingAndGlyphs">FALSO</text>
+        <text class="logo-vacio" x="100" y="150" text-anchor="middle" textLength="80" lengthAdjust="spacingAndGlyphs">VACÍO</text>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ BARRA LATERAL ============ -->
+  <aside class="side" aria-label="Backoffice">
+    <a class="side__brand" href="#resumen">
+      <svg class="logo"><use href="#logo"/></svg>
+      <span>Backoffice</span>
+    </a>
+    <nav class="side__nav" aria-label="Secciones">
+      <a href="#resumen" data-view="resumen"><span class="ico ico--home" aria-hidden="true"></span>Resumen</a>
+      <a href="#inscripciones" data-view="inscripciones"><span class="ico ico--list" aria-hidden="true"></span>Inscripciones <em class="side__count" id="nav-count"></em></a>
+      <a href="#contenido" data-view="contenido"><span class="ico ico--text" aria-hidden="true"></span>Textos</a>
+      <a href="#imagenes" data-view="imagenes"><span class="ico ico--img" aria-hidden="true"></span>Imágenes</a>
+    </nav>
+    <div class="side__foot">
+      <a class="side__site" href="../index.html" target="_blank" rel="noopener">Ver sitio ↗</a>
+      <div class="side__user"><span class="avatar" aria-hidden="true">FV</span><div><b>Equipo Falso Vacío</b><small>Administración</small></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <!-- ============ BARRA SUPERIOR ============ -->
+    <header class="topbar">
+      <div>
+        <p class="topbar__crumb">Falso Vacío · Escuela</p>
+        <h1 class="topbar__title" id="view-title">Resumen</h1>
+      </div>
+      <span class="mock-badge" title="Datos de ejemplo: nada se guarda en un servidor">Mockup · datos de ejemplo</span>
+      <div class="publish" id="publish-bar" hidden>
+        <span class="publish__count" id="publish-count">0 cambios sin publicar</span>
+        <button class="btn btn--ghost" id="btn-discard" type="button">Descartar</button>
+        <button class="btn btn--orange" id="btn-publish" type="button">Publicar cambios</button>
+      </div>
+    </header>
+
+    <!-- ============ RESUMEN ============ -->
+    <section class="view" data-view="resumen" aria-labelledby="view-title">
+      <div class="kpis" id="kpis"></div>
+
+      <div class="grid-2">
+        <article class="panel">
+          <header class="panel__head">
+            <div>
+              <h2>Ocupación por curso</h2>
+              <p class="panel__sub">Inscripciones activas sobre cupos del ciclo de enero</p>
+            </div>
+          </header>
+          <div class="occ" id="occupancy" role="list"></div>
+        </article>
+
+        <article class="panel">
+          <header class="panel__head">
+            <div>
+              <h2>Estado de pago</h2>
+              <p class="panel__sub">Inscripciones activas del ciclo</p>
+            </div>
+          </header>
+          <div class="status-bar" id="status-bar" role="img"></div>
+          <ul class="status-list" id="status-list"></ul>
+        </article>
+      </div>
+
+      <div class="grid-2 grid-2--wide">
+        <article class="panel">
+          <header class="panel__head">
+            <div>
+              <h2>Inscripciones por semana</h2>
+              <p class="panel__sub">Últimas 8 semanas · incluye canceladas</p>
+            </div>
+            <button class="btn btn--ghost btn--sm" id="toggle-week-table" type="button" aria-pressed="false">Ver tabla</button>
+          </header>
+          <div class="weeks" id="weeks"></div>
+          <table class="mini-table" id="weeks-table" hidden></table>
+        </article>
+
+        <article class="panel">
+          <header class="panel__head">
+            <div>
+              <h2>Últimas inscripciones</h2>
+              <p class="panel__sub">Haz clic para ver el detalle</p>
+            </div>
+            <div class="panel__links"><a class="link" href="#inscripciones/nueva">+ Nueva</a><a class="link" href="#inscripciones">Ver todas</a></div>
+          </header>
+          <ul class="recent" id="recent"></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ INSCRIPCIONES ============ -->
+    <section class="view" data-view="inscripciones" hidden>
+      <div class="toolbar">
+        <label class="search">
+          <span class="visually-hidden">Buscar</span>
+          <input type="search" id="q" placeholder="Buscar por nombre, correo o teléfono" autocomplete="off">
+        </label>
+        <div class="seg" role="group" aria-label="Filtrar por curso" id="course-filter"></div>
+        <label class="select">
+          <span class="visually-hidden">Estado</span>
+          <select id="status-filter">
+            <option value="">Todos los estados</option>
+            <option value="pagado">Pagado</option>
+            <option value="parcial">Pago parcial</option>
+            <option value="pendiente">Pendiente</option>
+            <option value="cancelado">Cancelado</option>
+          </select>
+        </label>
+        <button class="btn btn--ghost" id="btn-export" type="button">Exportar CSV</button>
+        <button class="btn btn--orange" id="btn-new" type="button">+ Nueva inscripción</button>
+      </div>
+
+      <div class="panel panel--flush">
+        <div class="table-wrap">
+          <table class="table" id="table">
+            <thead>
+              <tr>
+                <th><button data-sort="fecha" type="button">Fecha</button></th>
+                <th><button data-sort="nombre" type="button">Estudiante</button></th>
+                <th><button data-sort="curso" type="button">Curso</button></th>
+                <th>Forma de pago</th>
+                <th><button data-sort="estado" type="button">Estado</button></th>
+                <th class="num"><button data-sort="pagado" type="button">Pagado</button></th>
+                <th class="num">Saldo</th>
+              </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <footer class="table-foot" id="table-foot"></footer>
+      </div>
+    </section>
+
+    <!-- ============ TEXTOS ============ -->
+    <section class="view" data-view="contenido" hidden>
+      <div class="editor">
+        <nav class="editor__sections" id="sections" aria-label="Secciones del sitio"></nav>
+        <div class="editor__fields panel" id="fields" aria-live="polite"></div>
+        <div class="preview panel panel--flush">
+          <header class="preview__bar">
+            <span class="preview__dot"></span><span class="preview__dot"></span><span class="preview__dot"></span>
+            <span class="preview__url">falsovacio.com/sitio-web/</span>
+            <div class="seg seg--sm" role="group" aria-label="Tamaño de la vista previa">
+              <button type="button" class="is-active" data-device="desktop">Escritorio</button>
+              <button type="button" data-device="mobile">Móvil</button>
+            </div>
+          </header>
+          <div class="preview__stage" id="preview-stage">
+            <iframe id="site" src="../index.html" title="Vista previa del sitio" loading="eager"></iframe>
+          </div>
+          <p class="preview__note" id="preview-note" hidden>
+            La vista previa en vivo necesita abrir el backoffice desde un servidor (por ejemplo GitHub Pages): el navegador no deja leer el sitio desde un archivo local.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IMÁGENES ============ -->
+    <section class="view" data-view="imagenes" hidden>
+      <p class="intro">Reemplaza una imagen para verla aplicada en la vista previa del sitio. Las imágenes marcadas como decorativas no necesitan texto alternativo.</p>
+      <div class="media" id="media"></div>
+    </section>
+  </div>
+
+  <!-- ============ DETALLE DE INSCRIPCIÓN ============ -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" aria-labelledby="drawer-title" hidden tabindex="-1"></aside>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

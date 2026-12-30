@@ -8,9 +8,8 @@ ScreenProjection/
 ├── missionimprosible/  Panel de control + proyección del show
 ├── dejavu/             Temporizador con rebobinado
 ├── habiaunavez/        Gestor de animaciones (cabina de nave, planetas, fondos)
-├── sitio-web/          Página web de ejemplo de Falso Vacío (estática, publicada en /sitio-web/;
-│                       la versión en desarrollo vive en la rama `desarrollo`)
-├── en-construccion/    Portada de falsovacio.com mientras el sitio está en construcción
+├── sitio-web/          Sitio web de Falso Vacío (estático, publicado en la raíz de falsovacio.com;
+│                       los cambios en curso viven en la rama `desarrollo`)
 └── app4/               (cada app nueva es una carpeta hermana)
 ```
 

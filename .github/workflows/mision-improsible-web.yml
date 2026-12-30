@@ -9,7 +9,6 @@ on:
     paths:
       - 'missionimprosible/**'
       - 'sitio-web/**'
-      - 'en-construccion/**'
       - '.github/workflows/mision-improsible-web.yml'
   workflow_dispatch:
 
@@ -46,12 +45,16 @@ jobs:
 
       - run: npm run build:web
 
-      # Página de ejemplo del sitio web de Falso Vacío, servida en /sitio-web/
-      - run: cp -r ../sitio-web dist-web/sitio-web
+      # Sitio web de Falso Vacío en la raíz de falsovacio.com. Su index.html
+      # sustituye la redirección a control/; el panel sigue en /control/.
+      # Vite deja sus archivos con hash en assets/, así que no chocan con
+      # las carpetas de assets/ del sitio.
+      - run: cp -r ../sitio-web/. dist-web/
 
-      # Portada de falsovacio.com: página "en construcción". Sustituye la
-      # redirección a control/; el panel sigue en /control/.
-      - run: cp ../en-construccion/index.html dist-web/index.html
+      # Los enlaces viejos a /sitio-web/ llevan a la portada.
+      - run: |
+          mkdir -p dist-web/sitio-web
+          printf '%s\n' '<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=../"><title>Falso Vacío</title></head><body><a href="../">Ir a falsovacio.com</a></body></html>' > dist-web/sitio-web/index.html
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -82,6 +85,5 @@ jobs:
           |-----------|--------|---------|
           | **Build** | ${{ needs.build.result == 'success' && '✅ Success' || '❌ Failed' }} | npm run build:web |
           | **Deploy** | ${{ needs.deploy.result == 'success' && '✅ Success' || '❌ Failed' }} | GitHub Pages |
-          | **Portada** | ${{ needs.deploy.result == 'success' && '✅ Success' || '❌ Failed' }} | / (en construcción) |
-          | **Sitio web** | ${{ needs.deploy.result == 'success' && '✅ Success' || '❌ Failed' }} | /sitio-web/ |
+          | **Sitio web** | ${{ needs.deploy.result == 'success' && '✅ Success' || '❌ Failed' }} | / (falsovacio.com) |
           EOF
