@@ -344,6 +344,8 @@
   const people = $$('.elenco .persona');
   const nameTag = $('.elenco__name');
   const elencoSvg = $('.elenco');
+  // dejar presionado en móvil no abre el menú de la imagen
+  if (elencoSvg) elencoSvg.addEventListener('contextmenu', e => e.preventDefault());
   $$('.elenco__hit').forEach(hit => {
     const p = people[+hit.dataset.i];
     // punto más alto de la silueta (la cabeza), en coordenadas del viewBox

@@ -231,6 +231,13 @@ p { margin: 0 0 1em; }
 .hero__sun { position: absolute; left: 14%; width: 72%; aspect-ratio: 1; bottom: -22%; border-radius: 50%; background: linear-gradient(180deg, var(--c-orange) 22%, rgba(255, 117, 31, .55) 44%, rgba(255, 117, 31, 0) 68%); }
 .hero__sun::before { content: ""; position: absolute; left: -8%; right: -8%; top: 33%; height: 6px; background: var(--c-white); }
 .elenco { position: relative; display: block; width: 100%; height: auto; overflow: visible; }
+/* en móvil, dejar presionada una persona no selecciona ni abre el menú de la imagen */
+.hero__media, .hero__media * {
+  -webkit-user-select: none; user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  -webkit-tap-highlight-color: transparent;
+}
 /* desvanecido inferior: elenco y sol se funden con el fondo negro, sin corte brusco */
 /* el desvanecido inferior lo hace la máscara de .hero__media (persona + sol como un solo bloque) */
 .persona { transition: transform .35s var(--ease); }
