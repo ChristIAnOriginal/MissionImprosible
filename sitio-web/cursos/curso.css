@@ -276,3 +276,12 @@
 /* botón flotante con el color del curso */
 .cx .fab { background: var(--accent); color: var(--on); }
 .cx--void .fab { background: var(--c-orange); color: var(--c-black); }
+
+/* textura de marca (ver styles.css): desgaste en superficies de color, grano en las oscuras */
+.cx-hero__info,
+.cx-call { background-image: url(../assets/img/desgaste-oscuro.png); background-size: 650px; background-repeat: repeat; }
+.cx--void .cx-hero__info,
+.cx--void .cx-call { background-image: url(../assets/img/desgaste-claro.png), url(../assets/img/textura.png); background-size: 700px, 400px; background-blend-mode: normal, screen; }
+.cx-reviews,
+.cx-who__req,
+.cx-gallery { background-image: url(../assets/img/desgaste-claro.png); background-size: 700px; background-repeat: repeat; }

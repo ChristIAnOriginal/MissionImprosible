@@ -891,3 +891,18 @@ p { margin: 0 0 1em; }
   .star__ring { animation: none; transform: scale(1.1); opacity: .6; }
 }
 @media (min-width: 901px) { .galaxy__intro .eyebrow--school { white-space: nowrap; } }
+
+/* =========================================================
+   TEXTURA DE MARCA: desgaste (tinta gastada) y grano
+   desgaste-oscuro.png → motas oscuras sobre superficies de color
+   desgaste-claro.png  → grano claro sobre fondos negros
+   Ambas salen de la textura del logo "Explorando el Vacío".
+   ========================================================= */
+.hero,
+.about,
+.footer { background-image: url(../assets/img/desgaste-claro.png); background-size: 700px; background-repeat: repeat; }
+.hero__sun { background: url(../assets/img/desgaste-oscuro.png) center / 520px repeat, linear-gradient(180deg, var(--c-orange) 22%, rgba(255, 117, 31, .55) 44%, rgba(255, 117, 31, 0) 68%); }
+.course__top,
+.contact__side { background-image: url(../assets/img/desgaste-oscuro.png); background-size: 600px; background-repeat: repeat; }
+.btn--orange,
+.fab { background-image: url(../assets/img/desgaste-oscuro.png); background-size: 420px; background-repeat: repeat; }
