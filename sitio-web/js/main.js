@@ -189,8 +189,8 @@
         <div class="star-card__foot">
           <p class="price">${$('.price', src).innerHTML}</p>
           <div class="star-card__actions">
-            <a class="star-card__more" href="cursos/${{ n1: 'nivel-1', n2: 'nivel-2', n3: 'nivel-3', av: 'explorando-el-vacio' }[id]}.html">Ver más</a>
-            <a class="btn btn--jump btn--orange" href="https://forms.cloud.microsoft/r/wg10R7sGhw" target="_blank" rel="noopener"><small>Inscríbete</small><span>Saltar al vacío</span></a>
+            <a class="star-card__more" href="cursos/${{ n1: 'nivel-1', n2: 'nivel-2', n3: 'nivel-3', av: 'explorando-el-vacio' }[id]}.html">Quiero saber más</a>
+            <a class="btn btn--jump btn--orange" href="https://forms.cloud.microsoft/r/wg10R7sGhw" target="_blank" rel="noopener"><small>Inscribirme</small><span>Quiero saltar al Vacío</span></a>
           </div>
         </div>
       </div>`;
@@ -389,5 +389,5 @@
     watch.forEach(el => fio.observe(el));
   }
 
-  $('#year').textContent = new Date().getFullYear();
+  $('#year').textContent = Math.max(2027, new Date().getFullYear());
 })();
