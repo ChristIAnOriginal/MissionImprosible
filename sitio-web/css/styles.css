@@ -637,11 +637,16 @@ p { margin: 0 0 1em; }
 .seats small { display: block; margin-top: .4rem; font-size: .85rem; color: #555; }
 
 .course__foot { margin-top: auto; display: flex; flex-direction: column; align-items: stretch; gap: 14px; }
-.course__actions { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 10px; }
-.course__actions .btn { white-space: nowrap; padding-inline: .6em; }
-/* 4 tarjetas en fila: los botones van uno sobre otro */
+/* Los botones van uno sobre otro; solo se ponen lado a lado si la tarjeta
+   tiene ancho de sobra para que el texto quepa en una línea. */
+.course__foot { container-type: inline-size; }
+.course__actions { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.course__actions .btn { padding-inline: .6em; text-align: center; }
+@container (min-width: 480px) {
+  .course__actions { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+}
+/* 4 tarjetas en fila */
 @media (min-width: 1081px) {
-  .course__actions { grid-template-columns: 1fr; }
   .course__top h3 { font-size: 2.6rem; }
   .course__body { padding-inline: 20px; }
 }
@@ -801,6 +806,9 @@ p { margin: 0 0 1em; }
   .star-card { position: fixed; left: 12px !important; right: 12px; top: auto !important; bottom: 12px; width: auto; max-height: 75vh; overflow: auto; z-index: 60; }
   .star-card__head { margin: 0; transform: none; }
   .star-card__close { display: block; }
+  .star-card__actions { flex: 1 1 100%; flex-direction: column-reverse; align-items: stretch; gap: 12px; }
+  .star-card__actions .btn { width: 100%; }
+  .star-card__more { text-align: center; }
 
   .hero { min-height: 0; padding: 40px 0 calc(clamp(40px, 7vw, 90px) + 40px); }
   .hero__grid { grid-template-columns: 1fr; gap: 24px; }
