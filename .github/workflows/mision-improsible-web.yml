@@ -51,6 +51,11 @@ jobs:
       # las carpetas de assets/ del sitio.
       - run: cp -r ../sitio-web/. dist-web/
 
+      # Versión en los enlaces a CSS y JS (?v=dev → ?v=<commit>): cada
+      # publicación obliga al navegador a bajar los archivos nuevos, en vez de
+      # mezclar la página nueva con estilos viejos guardados en caché.
+      - run: sed -i "s/?v=dev/?v=${GITHUB_SHA::8}/g" dist-web/index.html dist-web/cursos/*.html
+
       # Los enlaces viejos a /sitio-web/ llevan a la portada.
       - run: |
           mkdir -p dist-web/sitio-web
