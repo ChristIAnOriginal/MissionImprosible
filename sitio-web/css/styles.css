@@ -212,7 +212,7 @@ p { margin: 0 0 1em; }
   min-height: min(calc(100svh - var(--header-h)), 820px);
   display: grid;
   align-items: center;
-  padding: 64px 0 56px;
+  padding: 64px 0 calc(clamp(40px, 7vw, 90px) + 56px);
   --outline-fill: var(--c-black);
 }
 .hero__texture { position: absolute; inset: 0; background: url(../assets/img/textura.png) 0 0 / 400px repeat; mix-blend-mode: screen; opacity: .08; pointer-events: none; }
@@ -513,17 +513,16 @@ p { margin: 0 0 1em; }
   left: 0; right: 0; bottom: -1px;
   height: clamp(40px, 7vw, 90px);
   background: var(--c-dark);
-  -webkit-mask: url(../assets/img/borde-rasgado.png) center bottom / 100% 100% no-repeat;
-          mask: url(../assets/img/borde-rasgado.png) center bottom / 100% 100% no-repeat;
-  transform: scaleY(-1); /* el desgarro del recorte original queda abajo: se voltea */
+  /* borde-rasgado-abajo.png es el recorte original volteado (desgarro arriba) */
+  -webkit-mask: url(../assets/img/borde-rasgado-abajo.png) center bottom / 100% 100% no-repeat;
+          mask: url(../assets/img/borde-rasgado-abajo.png) center bottom / 100% 100% no-repeat;
   pointer-events: none;
 }
 
 /* =========================================================
    NOSOTROS
    ========================================================= */
-/* mismo fondo negro con grano que el banner: continúa sin corte */
-.about { padding: 40px 0 110px; position: relative; overflow: hidden; background-color: var(--c-black); --outline-fill: var(--c-black); }
+.about { padding: 40px 0 110px; position: relative; overflow: hidden; }
 .about__title { font-size: clamp(2.6rem, 5vw, 4.8rem); }
 
 .about__grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: start; }
@@ -812,10 +811,10 @@ p { margin: 0 0 1em; }
   .star-card__actions .btn { width: 100%; }
   .star-card__more { text-align: center; }
 
-  .hero { min-height: 0; padding: 40px 0 40px; }
+  .hero { min-height: 0; padding: 40px 0 calc(clamp(40px, 7vw, 90px) + 40px); }
   .hero__grid { grid-template-columns: 1fr; gap: 24px; }
   .hero__text { max-width: none; }
-  .hero__media { padding-top: 30%; margin: 24px -24px -40px; }
+  .hero__media { padding-top: 30%; margin: 24px -24px calc(-40px - clamp(34px, 6vw, 76px)); }
   .hero__sun { left: 8%; width: 84%; bottom: -23%; }
   .hero__tear { font-size: 4.3vw; width: 64%; top: 19%; }
   .about__grid, .faq__grid, .contact__split { grid-template-columns: 1fr; gap: 32px; }
@@ -830,6 +829,7 @@ p { margin: 0 0 1em; }
   .stats strong { font-size: 2.6rem; }
   .form__row { grid-template-columns: 1fr; }
   .about, .courses, .faq { padding: 80px 0; }
+  .about { padding-top: 32px; }
   .brand__name { display: none; }
   .hero__ctas .btn { flex: 1 1 100%; }
   .about::before, .about::after { display: none; }
@@ -912,9 +912,10 @@ p { margin: 0 0 1em; }
 .hero,
 .about,
 .footer { background-image: url(../assets/img/desgaste-claro.png); background-size: 700px; background-repeat: repeat; }
-/* el grano del banner termina justo donde empieza el de Nosotros: sin corte entre ambos */
-.hero { background-position: center bottom; }
+/* el borde rasgado del banner lleva el mismo grano que Nosotros, alineado con él:
+   el gris con textura empieza en el desgarro, sin franja lisa entre ambos */
 .about { background-position: center top; }
+.hero > .torn-edge { background-image: url(../assets/img/desgaste-claro.png); background-size: 700px; background-repeat: repeat; background-position: center bottom; }
 .hero__sun { background: url(../assets/img/desgaste-oscuro.png) center / 520px repeat, linear-gradient(180deg, var(--c-orange) 22%, rgba(255, 117, 31, .55) 44%, rgba(255, 117, 31, 0) 68%); }
 .course__top,
 .contact__side { background-image: url(../assets/img/desgaste-oscuro.png); background-size: 600px; background-repeat: repeat; }
