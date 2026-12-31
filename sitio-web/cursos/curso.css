@@ -134,8 +134,8 @@
 }
 
 /* ---------- SECCIONES ---------- */
-.cx-sec { padding: 110px 0; }
-.cx-sec__head { margin-bottom: 48px; }
+.cx-sec { padding: 72px 0 88px; position: relative; }
+.cx-sec__head { margin-bottom: 36px; }
 .cx-sec__head--row { display: flex; justify-content: space-between; align-items: end; gap: 40px; }
 .cx-sec__head--row p { max-width: 36ch; margin: 0; }
 
@@ -197,7 +197,7 @@
 .cx--void .cx-who__req b { color: var(--c-orange); }
 
 /* llamado a la acción final */
-.cx-call { background: var(--accent); color: var(--on); --outline-fill: var(--accent); --stroke: var(--on); padding: 90px 0; }
+.cx-call { background: var(--accent); color: var(--on); --outline-fill: var(--accent); --stroke: var(--on); padding: 64px 0 96px; position: relative; }
 .cx--void .cx-call { background: var(--c-black) url(../assets/img/textura.png) 0 0 / 400px repeat; background-blend-mode: screen; border-top: 2px solid #333; }
 .cx-call__inner { display: flex; align-items: center; justify-content: space-between; gap: 32px 56px; }
 .cx-call .h-xl { margin-bottom: .8rem; text-shadow: 5px 5px 0 rgba(0, 0, 0, .18); }
@@ -257,8 +257,8 @@
   .cx-who__grid { grid-template-columns: 1fr; gap: 32px; }
   .cx-sec__head--row { flex-direction: column; align-items: start; gap: 1rem; }
   .cx-gallery__grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
-  .cx-call { padding: 72px 0; }
-  .cx-sec { padding: 80px 0; }
+  .cx-call { padding: 56px 0 80px; }
+  .cx-sec { padding: 56px 0 72px; }
 
   .cx-lightbox__close { top: 8px; right: 8px; }
   .cx-lightbox__nav--prev { left: 8px; }
@@ -287,3 +287,11 @@
 .cx-reviews,
 .cx-who__req,
 .cx-gallery { background-image: url(../assets/img/desgaste-claro.png); background-size: 700px; background-repeat: repeat; }
+
+/* bordes rasgados entre secciones (regla común en styles.css): color de la sección siguiente */
+.cx-learn { --rip-bg: url(../assets/img/desgaste-claro.png) left bottom / 700px repeat, var(--c-black); }
+.cx-gallery { --rip-bg: url(../assets/img/desgaste-claro.png) left bottom / 700px repeat, var(--c-dark); }
+.cx-gallery:has(+ .cx-who) { --rip-bg: var(--c-white); }
+.cx-reviews { --rip-bg: var(--c-white); }
+.cx .faq { --rip-bg: url(../assets/img/desgaste-oscuro.png) left bottom / 650px repeat, var(--accent); }
+.cx--void .faq { --rip-bg: url(../assets/img/desgaste-claro.png) left bottom / 700px repeat, var(--c-black); }
