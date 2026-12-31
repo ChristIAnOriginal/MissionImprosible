@@ -212,7 +212,7 @@ p { margin: 0 0 1em; }
   min-height: min(calc(100svh - var(--header-h)), 820px);
   display: grid;
   align-items: center;
-  padding: 64px 0 calc(clamp(40px, 7vw, 90px) + 56px);
+  padding: 64px 0 56px;
   --outline-fill: var(--c-black);
 }
 .hero__texture { position: absolute; inset: 0; background: url(../assets/img/textura.png) 0 0 / 400px repeat; mix-blend-mode: screen; opacity: .08; pointer-events: none; }
@@ -222,7 +222,7 @@ p { margin: 0 0 1em; }
 .hero__title .outline { -webkit-text-stroke-width: 5px; white-space: nowrap; }
 .hero__lead { font-size: 1.25rem; line-height: 1.5; color: #d6d6d6; max-width: 42ch; margin-bottom: 2rem; }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 1rem; }
-.btn--ghost { --bg: transparent; --fg: var(--c-white); border-color: var(--c-white); }
+.btn--ghost { --bg: var(--c-black); --fg: var(--c-white); border-color: var(--c-white); }
 .btn--ghost:hover { --bg: var(--c-white); --fg: var(--c-black); box-shadow: 4px 4px 0 var(--c-orange); }
 .btn--orange:hover { box-shadow: 4px 4px 0 var(--c-white); }
 
@@ -522,18 +522,14 @@ p { margin: 0 0 1em; }
 /* =========================================================
    NOSOTROS
    ========================================================= */
-.about { padding: 120px 0 110px; position: relative; overflow: hidden; }
-/* irrupción de color: bloques que entran desde el borde */
-.about::before, .about::after {
-  content: "";
-  position: absolute;
-  background: var(--c-orange);
-}
-.about::before { width: 90px; height: 90px; right: 0; top: 120px; }
-.about::after { width: 45px; height: 45px; right: 90px; top: 210px; background: var(--c-teal); }
+/* mismo fondo negro con grano que el banner: continúa sin corte */
+.about { padding: 40px 0 110px; position: relative; overflow: hidden; background-color: var(--c-black); --outline-fill: var(--c-black); }
+.about__title { font-size: clamp(2.6rem, 5vw, 4.8rem); }
 
 .about__grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: start; }
-.about__text p:not(.lead) { color: #e4e4e4; }
+/* los tres párrafos con el mismo color, fuente y tamaño */
+.about__text p { font-size: 1.25rem; line-height: 1.5; color: var(--c-white); }
+.about__text p strong { font-weight: inherit; }
 
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 2.5rem; border-top: 2px solid var(--c-gray); }
 .stats div { padding: 1.2rem 1rem 0 0; }
@@ -541,7 +537,8 @@ p { margin: 0 0 1em; }
 .stats strong { display: block; font-family: var(--f-title); font-size: 3.6rem; font-weight: 600; line-height: 1; }
 .stats strong::before { content: "+"; color: var(--c-orange); }
 .stats strong.is-exact::before { content: none; }
-.stats span { color: var(--c-gray); font-size: .95rem; }
+.stats span { color: var(--c-white); font-size: .95rem; }
+.stats span b { font-weight: 700; }
 
 .pillars-wrap { margin-top: 90px; }
 .pillars__title { font-size: clamp(2.4rem, 4.4vw, 3.6rem); margin: 0 0 1.6rem; }
@@ -815,10 +812,10 @@ p { margin: 0 0 1em; }
   .star-card__actions .btn { width: 100%; }
   .star-card__more { text-align: center; }
 
-  .hero { min-height: 0; padding: 40px 0 calc(clamp(40px, 7vw, 90px) + 40px); }
+  .hero { min-height: 0; padding: 40px 0 40px; }
   .hero__grid { grid-template-columns: 1fr; gap: 24px; }
   .hero__text { max-width: none; }
-  .hero__media { padding-top: 30%; margin: 24px -24px calc(-40px - clamp(34px, 6vw, 76px)); }
+  .hero__media { padding-top: 30%; margin: 24px -24px -40px; }
   .hero__sun { left: 8%; width: 84%; bottom: -23%; }
   .hero__tear { font-size: 4.3vw; width: 64%; top: 19%; }
   .about__grid, .faq__grid, .contact__split { grid-template-columns: 1fr; gap: 32px; }
@@ -858,7 +855,7 @@ p { margin: 0 0 1em; }
   color: var(--c-black);
   background: var(--c-orange);
   border: 2px solid var(--c-black);
-  box-shadow: 5px 5px 0 var(--c-white), 5px 5px 0 2px var(--c-black);
+  box-shadow: 0 0 0 var(--c-white);
   padding-block: .4em .35em;
   opacity: 0;
   pointer-events: none;
@@ -866,7 +863,7 @@ p { margin: 0 0 1em; }
   transition: opacity .3s, transform .3s var(--ease), box-shadow .2s var(--ease);
 }
 .fab.is-on { opacity: 1; pointer-events: auto; transform: none; }
-.fab:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--c-white), 8px 8px 0 2px var(--c-black); }
+.fab:hover { transform: translate(-3px, -3px); box-shadow: 4px 4px 0 var(--c-white); }
 /* título: deja claro que es para inscribirse */
 .fab__text { display: grid; line-height: .95; }
 .fab__text small { font-family: var(--f-text); font-size: .7rem; font-weight: 700; letter-spacing: .14em; }
@@ -915,6 +912,9 @@ p { margin: 0 0 1em; }
 .hero,
 .about,
 .footer { background-image: url(../assets/img/desgaste-claro.png); background-size: 700px; background-repeat: repeat; }
+/* el grano del banner termina justo donde empieza el de Nosotros: sin corte entre ambos */
+.hero { background-position: center bottom; }
+.about { background-position: center top; }
 .hero__sun { background: url(../assets/img/desgaste-oscuro.png) center / 520px repeat, linear-gradient(180deg, var(--c-orange) 22%, rgba(255, 117, 31, .55) 44%, rgba(255, 117, 31, 0) 68%); }
 .course__top,
 .contact__side { background-image: url(../assets/img/desgaste-oscuro.png); background-size: 600px; background-repeat: repeat; }

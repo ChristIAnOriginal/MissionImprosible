@@ -93,7 +93,9 @@
 .cx-ctas { display: flex; flex-wrap: wrap; gap: .8rem; }
 .cx-btn-main { --bg: var(--c-black); --fg: var(--c-white); }
 .cx-btn-main:hover { box-shadow: 4px 4px 0 var(--c-white); }
-.cx-btn-alt { --bg: transparent; --fg: var(--on); border-color: var(--on); }
+/* fondo sólido (no transparente) para que no se vea la textura de la sección */
+.cx-btn-alt { --bg: var(--accent); --fg: var(--on); border-color: var(--on); }
+.cx--void .cx-btn-alt { --bg: var(--c-black); }
 .cx-btn-alt:hover { box-shadow: 4px 4px 0 var(--on); }
 .cx--void .cx-btn-main { --bg: var(--c-orange); --fg: var(--c-black); border-color: var(--c-orange); }
 .cx--void .cx-btn-alt:hover { box-shadow: 4px 4px 0 var(--c-orange); }
