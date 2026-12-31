@@ -190,7 +190,7 @@
           <p class="price">${$('.price', src).innerHTML}</p>
           <div class="star-card__actions">
             <a class="star-card__more" href="cursos/${{ n1: 'nivel-1', n2: 'nivel-2', n3: 'nivel-3', av: 'explorando-el-vacio' }[id]}.html">Quiero saber más</a>
-            <a class="btn btn--jump btn--orange" href="https://forms.cloud.microsoft/r/wg10R7sGhw" target="_blank" rel="noopener"><small>Inscribirme</small><span>Quiero saltar al Vacío</span></a>
+            <a class="btn btn--jump btn--level" href="https://forms.cloud.microsoft/r/wg10R7sGhw" target="_blank" rel="noopener"><small>Inscribirme</small><span>Quiero saltar al Vacío</span></a>
           </div>
         </div>
       </div>`;
@@ -218,6 +218,7 @@
     const id = star.dataset.course;
     card.innerHTML = cardHTML(id);
     card.classList.toggle('star-card--void', id === 'av');
+    card.dataset.course = id;
     card.style.setProperty('--accent', getComputedStyle(star).getPropertyValue('--accent'));
     card.setAttribute('aria-label', `Curso ${$('.star__label', star).textContent.replace(/\s+/g, ' ').trim()}`);
     card.hidden = false;
