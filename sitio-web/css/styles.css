@@ -634,6 +634,9 @@ p { margin: 0 0 1em; }
 .course__body > p { font-size: .98rem; color: #333; }
 .course__facts { list-style: none; padding: 0; margin: 0 0 1.2rem; font-size: .92rem; }
 .course__facts li { display: flex; justify-content: space-between; gap: 12px; padding: .45rem 0; border-bottom: 1px dashed #bbb; }
+/* valores a la derecha; el horario se parte solo entre día y horas */
+.course__facts li > span, .star-card__facts li > span { text-align: right; }
+.course__facts .nw, .star-card__facts .nw { white-space: nowrap; }
 .course__facts b { font-family: var(--f-title); font-size: 1.15rem; font-weight: 500; text-transform: uppercase; letter-spacing: .05em; line-height: 1.3; }
 
 .seats { margin-bottom: 1.2rem; }
