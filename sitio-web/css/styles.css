@@ -210,10 +210,10 @@ p { margin: 0 0 1em; }
   position: relative;
   overflow: hidden;
   background: var(--c-black);
-  min-height: min(calc(100svh - var(--header-h)), 820px);
+  min-height: min(calc(100svh - var(--header-h)), 760px);
   display: grid;
   align-items: center;
-  padding: 64px 0 calc(clamp(40px, 7vw, 90px) + 56px);
+  padding: 48px 0 calc(clamp(40px, 7vw, 90px) + 32px);
   --outline-fill: var(--c-black);
 }
 .hero__texture { position: absolute; inset: 0; background: url(../assets/img/textura.png) 0 0 / 400px repeat; mix-blend-mode: screen; opacity: .08; pointer-events: none; }
@@ -526,7 +526,7 @@ p { margin: 0 0 1em; }
 /* =========================================================
    NOSOTROS
    ========================================================= */
-.about { padding: 40px 0 110px; position: relative; overflow: hidden; }
+.about { padding: 32px 0 96px; position: relative; overflow: hidden; }
 .about__title { font-size: clamp(2.6rem, 5vw, 4.8rem); }
 
 .about__grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: start; }
@@ -543,7 +543,7 @@ p { margin: 0 0 1em; }
 .stats span { color: var(--c-white); font-size: .95rem; }
 .stats span b { font-weight: 700; }
 
-.pillars-wrap { margin-top: 90px; }
+.pillars-wrap { margin-top: 56px; }
 .pillars__title { font-size: clamp(2.4rem, 4.4vw, 3.6rem); margin: 0 0 1.6rem; }
 .pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .pillar {
@@ -573,10 +573,10 @@ p { margin: 0 0 1em; }
 /* =========================================================
    CURSOS
    ========================================================= */
-.courses { background: var(--c-white); color: var(--c-black); padding: 120px 0; }
+.courses { background: var(--c-white); color: var(--c-black); padding: 64px 0 56px; }
 .courses .h-xl { text-shadow: 5px 5px 0 var(--c-gray); --stroke: var(--c-black); --outline-fill: var(--c-white); }
 
-.section-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 40px; }
+.section-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 32px; }
 .section-head__text { max-width: 44ch; font-size: 1.15rem; margin: 0; }
 
 .course-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
@@ -667,7 +667,7 @@ p { margin: 0 0 1em; }
 /* =========================================================
    FAQ
    ========================================================= */
-.faq { background: var(--c-white); color: var(--c-black); padding: 120px 0; }
+.faq { background: var(--c-white); color: var(--c-black); padding: 56px 0 104px; }
 .faq .h-xl { text-shadow: 5px 5px 0 var(--c-gray); --stroke: var(--c-black); --outline-fill: var(--c-white); }
 .faq__grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 64px; }
 .faq__list details { border-top: 2px solid var(--c-black); }
@@ -704,7 +704,7 @@ p { margin: 0 0 1em; }
    CONTACTO
    ========================================================= */
 .contact__split { display: grid; grid-template-columns: 1fr 1fr; }
-.contact__side { background: var(--c-orange); color: var(--c-black); padding: 100px max(40px, calc((100vw - var(--container)) / 2)) 100px; padding-right: 64px; }
+.contact__side { background: var(--c-orange); color: var(--c-black); padding: 72px max(40px, calc((100vw - var(--container)) / 2)) 104px; padding-right: 64px; }
 .contact__side .logo { color: var(--c-white); }
 .contact__side .h-xl { color: var(--c-white); text-shadow: 5px 5px 0 rgba(0, 0, 0, .3); margin-bottom: 1.4rem; }
 /* "¡Aún en el vacío / tenemos señal!" siempre en dos líneas: el tamaño sigue
@@ -717,7 +717,7 @@ p { margin: 0 0 1em; }
 .contact__list a { font-weight: 600; text-decoration: none; }
 .contact__list a:hover { text-decoration: underline; }
 
-.form { background: var(--c-white); color: var(--c-black); padding: 100px 64px; display: grid; gap: 1.1rem; align-content: center; }
+.form { background: var(--c-white); color: var(--c-black); padding: 72px 64px 104px; display: grid; gap: 1.1rem; align-content: center; }
 .form h3 { font-size: 3rem; }
 .form label { display: grid; gap: .35rem; font-family: var(--f-title); font-size: 1.2rem; text-transform: uppercase; letter-spacing: .06em; }
 .form input:not([type="radio"]), .form select, .form textarea {
@@ -821,7 +821,7 @@ p { margin: 0 0 1em; }
   .star-card__actions .btn { width: 100%; }
   .star-card__more { text-align: center; }
 
-  .hero { min-height: 0; padding: 40px 0 calc(clamp(40px, 7vw, 90px) + 40px); }
+  .hero { min-height: 0; padding: 32px 0 calc(clamp(40px, 7vw, 90px) + 32px); }
   .hero__grid { grid-template-columns: 1fr; gap: 24px; }
   .hero__text { max-width: none; }
   .hero__media { padding-top: 30%; margin: 24px -24px calc(-40px - clamp(34px, 6vw, 76px)); }
@@ -829,9 +829,9 @@ p { margin: 0 0 1em; }
   .hero__tear { font-size: 4.3vw; width: 64%; top: 19%; }
   .about__grid, .faq__grid, .contact__split { grid-template-columns: 1fr; gap: 32px; }
   .section-head { flex-direction: column; align-items: start; }
-  .contact__side { padding: 80px 24px; }
+  .contact__side { padding: 56px 24px; }
   .contact__title { font-size: min(4.9rem, calc(14.7vw - 7px)); }
-  .form { padding: 64px 24px; }
+  .form { padding: 56px 24px 80px; }
 }
 
 @media (max-width: 640px) {
@@ -839,11 +839,11 @@ p { margin: 0 0 1em; }
   .course-grid, .pillars { grid-template-columns: 1fr; }
   .stats strong { font-size: 2.6rem; }
   .form__row { grid-template-columns: 1fr; }
-  .about, .courses, .faq { padding: 80px 0; }
+  .about, .courses, .faq { padding: 56px 0; }
+  .about, .faq { padding-bottom: 80px; }
   .about { padding-top: 32px; }
   .brand__name { display: none; }
   .hero__ctas .btn { flex: 1 1 100%; }
-  .about::before, .about::after { display: none; }
 }
 
 /* ---------- Botón flotante "Saltar al vacío" ---------- */
@@ -931,3 +931,41 @@ p { margin: 0 0 1em; }
 .course__top,
 .contact__side { background-image: url(../assets/img/desgaste-oscuro.png); background-size: 600px; background-repeat: repeat; }
 /* los botones van lisos, sin textura */
+
+/* =========================================================
+   BORDES RASGADOS EN CADA CAMBIO DE COLOR
+   La sección siguiente "irrumpe" sobre la anterior: un ::after al pie de la
+   sección anterior, con el color (y el grano, alineado) de la siguiente.
+   ========================================================= */
+.about, .faq, .contact { position: relative; }
+.about::after, .faq::after, .contact::after,
+.cx-learn::after, .cx-gallery::after, .cx-reviews::after, .cx .faq::after, .cx-call::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  left: 0; right: 0; bottom: -1px;
+  height: clamp(28px, 4vw, 56px);
+  background: var(--rip-bg);
+  -webkit-mask: url(../assets/img/borde-rasgado-abajo.png) center bottom / 100% 100% no-repeat;
+          mask: url(../assets/img/borde-rasgado-abajo.png) center bottom / 100% 100% no-repeat;
+  pointer-events: none;
+}
+/* Nosotros → galaxia (espacio negro) */
+.about { --rip-bg: #050505; }
+/* Preguntas → contacto: naranja con grano a la izquierda, blanco a la derecha */
+.faq { --rip-bg: linear-gradient(90deg, transparent 50%, var(--c-white) 50%), url(../assets/img/desgaste-oscuro.png) left bottom / 600px repeat, var(--c-orange); }
+/* contacto / llamado final → pie negro con grano */
+.contact, .cx-call { --rip-bg: url(../assets/img/desgaste-claro.png) left bottom / 700px repeat, var(--c-black); }
+@media (max-width: 900px) {
+  .faq { --rip-bg: url(../assets/img/desgaste-oscuro.png) left bottom / 600px repeat, var(--c-orange); }
+  /* contacto apilado: sin hueco entre el bloque naranja y el formulario, con borde rasgado blanco */
+  .contact__split { gap: 0; }
+  .contact__side { position: relative; padding-bottom: 80px; --rip-bg: var(--c-white); }
+  .contact__side::after {
+    content: ""; position: absolute; z-index: 3; left: 0; right: 0; bottom: -1px;
+    height: clamp(28px, 4vw, 56px); background: var(--rip-bg);
+    -webkit-mask: url(../assets/img/borde-rasgado-abajo.png) center bottom / 100% 100% no-repeat;
+            mask: url(../assets/img/borde-rasgado-abajo.png) center bottom / 100% 100% no-repeat;
+    pointer-events: none;
+  }
+}
