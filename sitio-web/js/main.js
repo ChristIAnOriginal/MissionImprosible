@@ -176,7 +176,8 @@
     const name = h3.textContent.replace(/\s+/g, ' ').trim();
     const facts = $$('.course__facts li', src).map(li => {
       const k = $('b', li).textContent;
-      return `<li><b>${esc(k)}</b> ${esc(li.textContent.replace(k, '').trim())}</li>`;
+      // el valor se copia con su marcado: el horario lleva día y horas en piezas que no se parten
+      return `<li><b>${esc(k)}</b> ${$('span', li).outerHTML}</li>`;
     }).join('');
     const seats = $('.seats', src);
     return `
