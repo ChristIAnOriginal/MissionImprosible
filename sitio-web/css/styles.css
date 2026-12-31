@@ -919,5 +919,4 @@ p { margin: 0 0 1em; }
 .hero__sun { background: url(../assets/img/desgaste-oscuro.png) center / 520px repeat, linear-gradient(180deg, var(--c-orange) 22%, rgba(255, 117, 31, .55) 44%, rgba(255, 117, 31, 0) 68%); }
 .course__top,
 .contact__side { background-image: url(../assets/img/desgaste-oscuro.png); background-size: 600px; background-repeat: repeat; }
-.btn--orange,
-.fab { background-image: url(../assets/img/desgaste-oscuro.png); background-size: 420px; background-repeat: repeat; }
+/* los botones van lisos, sin textura */
