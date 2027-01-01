@@ -163,6 +163,9 @@
 
 /* reseñas */
 .cx-reviews { background: var(--c-dark); --outline-fill: var(--c-dark); }
+/* "Exploradores del Vacío" en una sola línea: el título se achica lo justo para caber junto al texto */
+.cx-reviews .h-xl { font-size: clamp(2.4rem, 5.4vw, 5.6rem); }
+.cx-reviews .h-xl .outline { white-space: nowrap; }
 .cx-reviews__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
 .cx-review { position: relative; height: 100%; margin: 0; padding: 40px 28px 26px; display: flex; flex-direction: column; background: var(--c-black); border-top: 8px solid var(--accent); }
 .cx--void .cx-review { border-top-color: var(--c-orange); }
@@ -256,6 +259,7 @@
   .cx-learn__grid li:nth-child(even) { padding-left: 1.2rem; border-left: 2px solid var(--c-black); }
   .cx-who__grid { grid-template-columns: 1fr; gap: 32px; }
   .cx-sec__head--row { flex-direction: column; align-items: start; gap: 1rem; }
+  .cx-reviews .h-xl { font-size: calc(10.3vw - 5px); }
   .cx-gallery__grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
   .cx-call { padding: 56px 0 80px; }
   .cx-sec { padding: 56px 0 72px; }
